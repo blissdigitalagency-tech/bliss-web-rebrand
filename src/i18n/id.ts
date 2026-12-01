@@ -178,7 +178,7 @@ export const id: Dictionary = {
   aboutHome: {
     titleA: "Agensi Google Partner",
     titleB: "*berbasis di Indonesia*",
-    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa yang sederhana. Akun iklan tetap atas nama Anda, dan kami jaga bagai milik kami sendiri.",
+    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami jaga bagai milik kami sendiri.",
   },
 
   about: {
@@ -286,7 +286,7 @@ export const id: Dictionary = {
     eyebrow: "Kenapa Kami",
     titleA: "Anda jalankan bisnisnya.",
     titleB: "Kami jalankan pemasarannya.",
-    lede: "Satu tim mengurus iklan, website, dan media sosial Anda. Kami tangani pekerjaan hariannya, dan kami jelaskan setiap hasil dengan bahasa yang sederhana.",
+    lede: "Satu tim mengurus iklan, website, dan media sosial Anda. Kami tangani pekerjaan hariannya, dan kami jelaskan setiap hasil dengan bahasa sederhana.",
     example: "Contoh",
     people: {
       label: "Orang yang Tepat",
@@ -392,7 +392,7 @@ export const id: Dictionary = {
       {
         q: "Bagaimana kalian melaporkan hasil?",
         a: [
-          "Kami sepakati satu tujuan bersama Anda terlebih dahulu, seperti penjualan, prospek, atau booking. Lalu kami lakukan tinjauan 360 lengkap atas hasil Anda secara rutin. Tinjauan ini mencakup iklan, tracking, website, konten, dan anggaran Anda. Kami presentasikan dan jelaskan dengan bahasa yang sederhana.",
+          "Kami sepakati satu tujuan bersama Anda terlebih dahulu, seperti penjualan, prospek, atau booking. Lalu kami lakukan tinjauan 360 lengkap atas hasil Anda secara rutin. Tinjauan ini mencakup iklan, tracking, website, konten, dan anggaran Anda. Kami presentasikan dan jelaskan dengan bahasa sederhana.",
         ],
       },
       {
@@ -452,7 +452,7 @@ export const id: Dictionary = {
     lede: "Bliss Digital adalah agensi Google Partner di Jakarta. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
     storyEyebrow: "Cerita Kami",
     storyText:
-      "Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa yang sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
+      "Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
     mvEyebrow: "Visi dan Misi",
     mvTitle: "Mengapa kami *melakukan ini*",
     mission: "Misi Kami",

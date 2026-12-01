@@ -191,7 +191,7 @@ export const en = {
   aboutHome: {
     titleA: "A Google Partner agency",
     titleB: "*based in Indonesia*",
-    text: "Bliss Digital is a Google Partner agency in South Jakarta. We run Google Ads, websites and social media for hotels, clinics, food brands, retailers and manufacturers. We *check the tracking before we spend*, and we explain every result in simple words. Your ad accounts stay in your name, and we look after them as if they were our own.",
+    text: "Bliss Digital is a Google Partner agency in South Jakarta. We run Google Ads, websites and social media for hotels, clinics, food brands, retailers and manufacturers. We *check the tracking before we spend*, and we explain every result in plain words. Your ad accounts stay in your name, and we look after them as if they were our own.",
   },
 
   about: {
@@ -472,7 +472,7 @@ export const en = {
     mvTitle: "Why we *do this*",
     mission: "Our Mission",
     missionText:
-      "Bliss Digital’s mission is to run marketing that clients can check for themselves. Every engagement starts with one goal agreed before any spend: sales, leads or bookings. Tracking is tested with one real action before the ads go live, results are reported in simple words, and Google Ads and Analytics accounts stay in the client’s name.",
+      "Bliss Digital’s mission is to run marketing that clients can check for themselves. Every engagement starts with one goal agreed before any spend: sales, leads or bookings. Tracking is tested with one real action before the ads go live, results are reported in plain words, and Google Ads and Analytics accounts stay in the client’s name.",
     vision: "Our Vision",
     visionText:
       "Bliss Digital’s vision is that every business we work with knows exactly what its marketing brings back. We assess every campaign, website and post by the sales, leads or bookings it produces, and we report those numbers so they’re easy to understand.",
