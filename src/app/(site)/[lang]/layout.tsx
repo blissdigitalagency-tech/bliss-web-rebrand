@@ -93,6 +93,12 @@ try{if(sessionStorage.getItem("bliss-intro")==="1"||!document.documentElement.cl
 if(n&&n.type==="reload"){history.scrollRestoration="manual";scrollTo(0,0);addEventListener("load",function(){scrollTo(0,0);setTimeout(function(){history.scrollRestoration="auto"},0)})}})()`}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHWBJZSL"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        </script>
       </head>
       <body>
         <Nav lang={lang} t={t.nav} />
