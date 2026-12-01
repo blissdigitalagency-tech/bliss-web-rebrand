@@ -37,6 +37,8 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 // off (the default for now) they load on every visit; set
 // NEXT_PUBLIC_COOKIE_BANNER=on to load them only after a visitor accepts.
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || undefined;
+// Google Tag Manager container (bliss-web). NEXT_PUBLIC_GTM_ID=off turns it off.
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID === "off" ? undefined : process.env.NEXT_PUBLIC_GTM_ID || "GTM-MHWBJZSL";
 const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || undefined;
 const ASK_FIRST = process.env.NEXT_PUBLIC_COOKIE_BANNER === "on";
 
@@ -93,21 +95,15 @@ try{if(sessionStorage.getItem("bliss-intro")==="1"||!document.documentElement.cl
 if(n&&n.type==="reload"){history.scrollRestoration="manual";scrollTo(0,0);addEventListener("load",function(){scrollTo(0,0);setTimeout(function(){history.scrollRestoration="auto"},0)})}})()`}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHWBJZSL"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        </script>
       </head>
       <body>
         <Nav lang={lang} t={t.nav} />
         <main id="top">{children}</main>
-        <Footer lang={lang} t={t.footer} nav={t.nav} cookieSettings={ASK_FIRST && Boolean(GA_ID || PIXEL_ID)} />
+        <Footer lang={lang} t={t.footer} nav={t.nav} cookieSettings={ASK_FIRST && Boolean(GTM_ID || GA_ID || PIXEL_ID)} />
         <WhatsAppFloat label={t.common.whatsappFloat} greeting={t.common.whatsappGreeting} />
         <ToTop label={t.nav.backToTop} />
         <SiteEffects />
-        <ConsentBanner t={t.consent} privacyHref={`/${lang}/privacy`} gaId={GA_ID} pixelId={PIXEL_ID} askFirst={ASK_FIRST} />
+        <ConsentBanner t={t.consent} privacyHref={`/${lang}/privacy`} gtmId={GTM_ID} gaId={GA_ID} pixelId={PIXEL_ID} askFirst={ASK_FIRST} />
       </body>
     </html>
   );

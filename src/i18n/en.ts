@@ -624,7 +624,7 @@ export const en = {
         p: [
           "This site uses the following tools, which set cookies in your browser when you visit:",
           [
-            "Google Analytics 4, loaded through the Google tag, to count visits, see which pages people use, and measure our Google Ads",
+            "Google Analytics 4, loaded through Google Tag Manager and the Google tag, to count visits, see which pages people use, and measure our Google Ads",
             "the Meta Pixel, to measure our ads on Facebook and Instagram",
           ],
           "You can stop or limit this tracking at any time: block or clear cookies in your browser’s settings, use Google’s Analytics opt-out browser add-on (tools.google.com/dlpage/gaoptout), turn off ad personalisation in Google’s My Ad Center (myadcenter.google.com), or change your ad preferences in Meta’s Accounts Center.",

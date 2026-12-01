@@ -20,6 +20,8 @@ export const TOOL_LOCALES: Locale[] = ["en", "id"];
 export const toolPath = (lang: Locale) => `/${lang}/tools/ai-readiness`;
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "";
+// Same Google Tag Manager container as the rest of the site (layout.tsx)
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID === "off" ? "" : process.env.NEXT_PUBLIC_GTM_ID || "GTM-MHWBJZSL";
 const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "";
 const ASK_FIRST = process.env.NEXT_PUBLIC_COOKIE_BANNER === "on";
 
@@ -117,16 +119,16 @@ function footer(lang: Locale) {
 }
 
 /**
- * Meta Pixel and GA4, as on the rest of the site (src/components/consent.tsx):
+ * Google Tag Manager, Meta Pixel and GA4, as on the rest of the site (src/components/consent.tsx):
  * with the cookie banner off they load unless the visitor declined while it
  * was on; with it on, only after they accepted on the main site. A click on a
  * WhatsApp, phone or email link sends a Contact event.
  */
 function tracking() {
-  if (!GA_ID && !PIXEL_ID) return "";
+  if (!GTM_ID && !GA_ID && !PIXEL_ID) return "";
   return `<script>
 (function(){
-  var GA = ${JSON.stringify(GA_ID)}, PX = ${JSON.stringify(PIXEL_ID)}, ASK = ${ASK_FIRST};
+  var GTM = ${JSON.stringify(GTM_ID)}, GA = ${JSON.stringify(GA_ID)}, PX = ${JSON.stringify(PIXEL_ID)}, ASK = ${ASK_FIRST};
   var c = null; try { c = localStorage.getItem('bliss-consent'); } catch(e) {}
   if (ASK ? c !== 'granted' : c === 'denied') return;
   // The tag scripts download once the page has loaded and the browser is idle.
@@ -142,11 +144,17 @@ function tracking() {
     later('https://connect.facebook.net/en_US/fbevents.js');
     fbq('consent', 'grant'); fbq('init', PX); fbq('track', 'PageView');
   }
-  if (GA) {
+  if (GTM || GA) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function(){ dataLayer.push(arguments); };
     var all = function(v){ return { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v }; };
     gtag('consent', 'default', all('denied')); gtag('consent', 'update', all('granted'));
+  }
+  if (GTM) {
+    dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    later('https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM));
+  }
+  if (GA) {
     gtag('js', new Date()); gtag('config', GA);
     later('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA));
   }
@@ -167,9 +175,17 @@ function policy(html: string) {
   const hashes = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(
     ([, code]) => `'sha256-${createHash("sha256").update(code, "utf8").digest("base64")}'`,
   );
-  const script = ["'self'", ...hashes, PIXEL_ID && "https://connect.facebook.net", GA_ID && "https://www.googletagmanager.com"];
-  const connect = ["'self'", PIXEL_ID && "https://www.facebook.com https://connect.facebook.net", GA_ID && "https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com"];
-  const img = ["'self' data:", PIXEL_ID && "https://www.facebook.com", GA_ID && "https://*.google-analytics.com https://www.googletagmanager.com"];
+  const script = ["'self'", ...hashes, PIXEL_ID && "https://connect.facebook.net", (GTM_ID || GA_ID) && "https://www.googletagmanager.com"];
+  const connect = ["'self'", PIXEL_ID && "https://www.facebook.com https://connect.facebook.net", (GTM_ID || GA_ID) && "https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com"];
+  const img = ["'self' data:", PIXEL_ID && "https://www.facebook.com", (GTM_ID || GA_ID) && "https://*.google-analytics.com https://www.googletagmanager.com"];
+  // Google Ads tags inside the Tag Manager container (conversions, remarketing),
+  // with the domains Google lists for a Content-Security-Policy
+  const ads = GTM_ID && "https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://www.google.co.id";
+  script.push(ads);
+  connect.push(ads);
+  // The remarketing pixel uses the visitor's local Google domain (google.com.my,
+  // google.co.id...), so images may come from any https address
+  img.push(GTM_ID && "https:");
   const list = (a: (string | false)[]) => a.filter(Boolean).join(" ");
   return [
     "default-src 'none'",

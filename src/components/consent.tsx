@@ -1,6 +1,7 @@
 "use client";
 
-// Analytics and ad tags (Google tag with GA4, Meta Pixel), in two modes:
+// Analytics and ad tags (Google Tag Manager, Google tag with GA4, Meta Pixel),
+// in two modes:
 //
 // - Banner off (askFirst false, the current setting): the tags load on every
 //   visit, with no banner. A visitor who declined while the banner was on
@@ -69,20 +70,42 @@ function addWhenIdle(src: string) {
   else addEventListener("load", idle, { once: true });
 }
 
-/** Google tag with GA4, with Consent Mode v2 signals. Runs only after Accept. */
-function loadGoogle(id: string) {
-  if (window.gtag) return;
+/**
+ * The shared Google queue (dataLayer, gtag) with Consent Mode v2 signals, set
+ * up once for Tag Manager and the Google tag. Runs only after Accept.
+ */
+function googleQueue() {
+  if (window.gtag) return window.gtag;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () {
-    // gtag.js reads the arguments object itself, as in Google's own snippet
+    // Google's scripts read the arguments object itself, as in Google's own snippet
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
   };
   const all = (v: "granted" | "denied") => ({ ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
   window.gtag("consent", "default", all("denied"));
   window.gtag("consent", "update", all("granted"));
-  window.gtag("js", new Date());
-  window.gtag("config", id);
+  return window.gtag;
+}
+
+const loaded = new Set<string>();
+
+/** Google Tag Manager container, as in Google's own snippet. Runs only after Accept. */
+function loadTagManager(id: string) {
+  if (loaded.has(id)) return;
+  loaded.add(id);
+  googleQueue();
+  window.dataLayer!.push({ "gtm.start": Date.now(), event: "gtm.js" });
+  addWhenIdle(`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(id)}`);
+}
+
+/** Google tag with GA4. Runs only after Accept. */
+function loadGoogle(id: string) {
+  if (loaded.has(id)) return;
+  loaded.add(id);
+  const gtag = googleQueue();
+  gtag("js", new Date());
+  gtag("config", id);
   addWhenIdle(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`);
 }
 
@@ -132,7 +155,7 @@ function clearTrackingCookies() {
   for (const n of names) for (const d of domains) document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d}`;
 }
 
-export function ConsentBanner({ t, privacyHref, gaId, pixelId, askFirst }: { t: Dictionary["consent"]; privacyHref: string; gaId?: string; pixelId?: string; askFirst: boolean }) {
+export function ConsentBanner({ t, privacyHref, gtmId, gaId, pixelId, askFirst }: { t: Dictionary["consent"]; privacyHref: string; gtmId?: string; gaId?: string; pixelId?: string; askFirst: boolean }) {
   // "pending" on the server and in the first client render, so the HTML matches
   const choice = useSyncExternalStore(subscribe, readChoice, () => "pending" as const);
   const [reopened, setReopened] = useState(false);
@@ -146,9 +169,10 @@ export function ConsentBanner({ t, privacyHref, gaId, pixelId, askFirst }: { t: 
   const load = askFirst ? choice === "granted" : choice === null || choice === "granted";
   useEffect(() => {
     if (!load) return;
+    if (gtmId) loadTagManager(gtmId);
     if (gaId) loadGoogle(gaId);
     if (pixelId) loadMeta(pixelId);
-  }, [load, gaId, pixelId]);
+  }, [load, gtmId, gaId, pixelId]);
 
   // Meta counts each page; GA4 counts in-app page changes by itself
   useEffect(() => {
@@ -196,7 +220,7 @@ export function ConsentBanner({ t, privacyHref, gaId, pixelId, askFirst }: { t: 
     dispatchEvent(new Event(CHANGED));
   };
 
-  if (!askFirst || (!gaId && !pixelId)) return null; // banner off, or nothing to ask about
+  if (!askFirst || (!gtmId && !gaId && !pixelId)) return null; // banner off, or nothing to ask about
   if (choice === "pending" || (choice !== null && !reopened)) return null;
 
   return (

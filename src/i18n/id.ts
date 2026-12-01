@@ -605,7 +605,7 @@ export const id: Dictionary = {
         p: [
           "Situs ini memakai alat berikut, yang memasang cookie di browser Anda saat Anda berkunjung:",
           [
-            "Google Analytics 4, yang dimuat lewat Google tag, untuk menghitung kunjungan, melihat halaman yang dibuka pengunjung, dan mengukur iklan Google Ads kami",
+            "Google Analytics 4, yang dimuat lewat Google Tag Manager dan Google tag, untuk menghitung kunjungan, melihat halaman yang dibuka pengunjung, dan mengukur iklan Google Ads kami",
             "Meta Pixel, untuk mengukur iklan kami di Facebook dan Instagram",
           ],
           "Anda bisa menghentikan atau membatasi pelacakan ini kapan saja: blokir atau hapus cookie lewat pengaturan browser Anda, gunakan add-on browser untuk menolak Google Analytics (tools.google.com/dlpage/gaoptout), matikan personalisasi iklan di My Ad Center dari Google (myadcenter.google.com), atau ubah preferensi iklan di Accounts Center milik Meta.",
