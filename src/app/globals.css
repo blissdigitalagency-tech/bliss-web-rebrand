@@ -2808,6 +2808,16 @@ em.hero__word {
   text-transform: uppercase;
 }
 
+/* Blog with no published articles yet */
+.posts__empty {
+  max-width: 560px;
+  margin: 48px auto 0;
+  text-align: center;
+  font-size: 17px;
+  line-height: 26px;
+  color: var(--muted);
+}
+
 .posts {
   max-width: 1200px;
   margin: 64px auto 0;

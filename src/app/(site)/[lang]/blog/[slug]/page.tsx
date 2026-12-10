@@ -8,7 +8,11 @@ import { BackLink, NextLink } from "@/components/sections";
 import { COMING_SOON } from "@/lib/launch";
 import { ComingSoonView, comingSoonMetadata } from "@/components/ComingSoonView";
 
-export const dynamicParams = false;
+// Rebuilt in the background every 12 hours, so scheduled posts appear on
+// their day without a new deploy (see isPublished in src/lib/content.ts)
+export const revalidate = 43200;
+// A post published after the last deploy is built the first time it is visited
+export const dynamicParams = true;
 export const generateStaticParams = () => locales.flatMap((lang) => getPosts(lang).map((p) => ({ lang, slug: p.slug })));
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/blog/[slug]">) {

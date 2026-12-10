@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
     // replacements a new name.
     minimumCacheTTL: 2678400,
   },
+  // The blog and sitemap read /content from disk when they rebuild every 12
+  // hours on Vercel, so the files must be packed with the server functions
+  outputFileTracingIncludes: {
+    "/**": ["./content/**/*"],
+  },
   experimental: {
     // 404 page for addresses outside /en and /id (src/app/global-not-found.tsx)
     globalNotFound: true,

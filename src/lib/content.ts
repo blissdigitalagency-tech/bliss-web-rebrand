@@ -62,6 +62,20 @@ function readFolder(folder: string) {
 
 const newestFirst = <T extends { date: string }>(a: T, b: T) => b.date.localeCompare(a.date);
 
+/** Today's date in Jakarta, as YYYY-MM-DD. */
+const todayInJakarta = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date());
+
+/**
+ * Whether a post is public. On the live site a post shows once its "draft"
+ * box is unticked and its date has arrived (Jakarta time), so a future date
+ * schedules it. The blog pages are rebuilt every 12 hours (`revalidate` in
+ * the blog routes), so a scheduled post appears within 12 hours of its day
+ * starting. On your own computer (npm run dev) every post shows, so drafts
+ * can be previewed.
+ */
+const isPublished = (p: { draft: boolean; date: string }) =>
+  process.env.NODE_ENV === "development" || (!p.draft && p.date <= todayInJakarta());
+
 export function getPosts(locale: Locale): Post[] {
   return readFolder(`blog/${locale}`)
     .map(({ slug, data, html }) => ({
@@ -77,6 +91,7 @@ export function getPosts(locale: Locale): Post[] {
       translationOf: data.translationOf || undefined,
       html,
     }))
+    .filter(isPublished)
     .sort(newestFirst);
 }
 

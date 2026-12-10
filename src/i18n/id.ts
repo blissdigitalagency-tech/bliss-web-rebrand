@@ -559,6 +559,7 @@ export const id: Dictionary = {
     eyebrow: "Blog",
     title: "Pemasaran, dengan *bahasa sederhana*",
     lede: "Panduan singkat dari tim kami tentang iklan, tracking, dan website. Apa yang berhasil, apa yang perlu dicek, dan apa yang perlu ditanyakan ke agensi Anda.",
+    empty: "Artikel pertama sedang kami siapkan. Kunjungi lagi dalam waktu dekat, atau tanyakan apa saja lewat WhatsApp sementara itu.",
   },
 
   privacy: {

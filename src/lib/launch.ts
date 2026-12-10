@@ -4,7 +4,7 @@
 // index it. Set a section to false to bring its real pages back.
 export const COMING_SOON = {
   cases: true,
-  blog: true,
+  blog: false,
 } as const;
 
 export type ComingSoonSection = keyof typeof COMING_SOON;

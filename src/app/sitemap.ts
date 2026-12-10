@@ -3,6 +3,10 @@ import { locales, siteUrl, type Locale } from "@/i18n/config";
 import { getCaseStudies, getPosts, translations } from "@/lib/content";
 import { COMING_SOON } from "@/lib/launch";
 
+// Rebuilt in the background every 12 hours, so scheduled posts appear on
+// their day without a new deploy (see isPublished in src/lib/content.ts)
+export const revalidate = 43200;
+
 // Every page in both languages, with links between the translations
 export default function sitemap(): MetadataRoute.Sitemap {
   const entry = (paths: Partial<Record<Locale, string>>, lastModified?: string) => {

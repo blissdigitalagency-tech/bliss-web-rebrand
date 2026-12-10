@@ -19,12 +19,20 @@ const postFields = {
     slug: { label: "Web address", description: "The last part of the link, e.g. check-tracking-before-ads" },
   }),
   topic: fields.text({ label: "Topic", description: "One or two words, shown as the pill on the card (e.g. Tracking)" }),
-  date: fields.date({ label: "Date", validation: { isRequired: true } }),
+  date: fields.date({
+    label: "Publish date",
+    description: "The article appears on the site on this day (Jakarta time, within 12 hours). Pick a future date to schedule it.",
+    validation: { isRequired: true },
+  }),
   readTime: fields.integer({ label: "Reading time (minutes)", defaultValue: 5 }),
   image: fields.image({ label: "Image", directory: "public/images/blog", publicPath: "/images/blog/" }),
   imageAlt: fields.text({ label: "Image description", description: "What the image shows, for screen readers and Google" }),
   excerpt: fields.text({ label: "Summary", multiline: true, description: "Two sentences for the card and Google results" }),
-  draft: fields.checkbox({ label: "Show the “draft” label", description: "Untick when the article has been reviewed", defaultValue: true }),
+  draft: fields.checkbox({
+    label: "Draft (hidden from the site)",
+    description: "Ticked articles stay off the live site. Untick when it has been reviewed and is ready to go out on its publish date.",
+    defaultValue: true,
+  }),
   body: fields.markdoc({ label: "Article", extension: "md" }),
 };
 
