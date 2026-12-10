@@ -69,7 +69,7 @@ export default async function SocialMediaPage({ params }: PageProps<"/[lang]/ser
         lang={lang}
         path="/services/social-media"
         name={t.meta.social.title}
-        serviceType="Social media management"
+        serviceType={lang === "id" ? "Pengelolaan media sosial" : "Social media management"}
         description={t.meta.social.description}
         crumbs={crumbs}
         faq={p.faq.items}

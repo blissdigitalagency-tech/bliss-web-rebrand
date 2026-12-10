@@ -1,20 +1,32 @@
-// 404 for addresses outside /en and /id that the proxy doesn't redirect
-// (e.g. a missing file). It skips the site layout, so it brings its own
-// <html>, styles and fonts.
+// The 404 page for every missing address, including /en and /id ones: with
+// the [lang] layout as the site's root, Next.js sends all 404s here. It skips
+// the site layout, so it brings its own <html>, styles and fonts. The
+// language comes from the header src/proxy.ts sets on /en and /id addresses;
+// anything else gets English.
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import "./globals.css";
 import { jakarta, fragment } from "./fonts";
-import { getDictionary, defaultLocale } from "@/i18n/config";
+import { getDictionary, defaultLocale, hasLocale, htmlLang, LOCALE_HEADER, type Locale } from "@/i18n/config";
 import { NotFoundView } from "@/components/NotFoundView";
 
-export const metadata: Metadata = { title: "Page not found | Bliss Digital", robots: { index: false } };
+async function requestLocale(): Promise<Locale> {
+  const value = (await headers()).get(LOCALE_HEADER) ?? "";
+  return hasLocale(value) ? value : defaultLocale;
+}
 
-export default function GlobalNotFound() {
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await requestLocale();
+  return { title: `${getDictionary(locale).notFound.title} | Bliss Digital`, robots: { index: false } };
+}
+
+export default async function GlobalNotFound() {
+  const locale = await requestLocale();
   return (
-    <html lang="en" className={`${jakarta.variable} ${fragment.variable}`}>
+    <html lang={htmlLang[locale]} className={`${jakarta.variable} ${fragment.variable}`}>
       <body>
         <main>
-          <NotFoundView lang={defaultLocale} t={getDictionary(defaultLocale).notFound} />
+          <NotFoundView lang={locale} t={getDictionary(locale).notFound} />
         </main>
       </body>
     </html>

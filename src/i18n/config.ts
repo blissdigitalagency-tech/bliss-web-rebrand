@@ -7,6 +7,10 @@ export const defaultLocale: Locale = "en";
 
 export const hasLocale = (value: string): value is Locale => (locales as readonly string[]).includes(value);
 
+// Request header the proxy sets on /en and /id addresses, so the 404 page
+// (which renders outside the [lang] layout) knows the language
+export const LOCALE_HEADER = "x-bliss-locale";
+
 const dictionaries = { en, id };
 export const getDictionary = (locale: Locale) => dictionaries[locale];
 

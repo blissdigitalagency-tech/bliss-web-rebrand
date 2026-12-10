@@ -72,7 +72,7 @@ export default async function GoogleAdsPage({ params }: PageProps<"/[lang]/servi
         lang={lang}
         path="/services/google-ads"
         name={t.meta.googleAds.title}
-        serviceType="Google Ads management"
+        serviceType={lang === "id" ? "Pengelolaan Google Ads" : "Google Ads management"}
         description={t.meta.googleAds.description}
         crumbs={g.crumbs}
         faq={g.faq.items}

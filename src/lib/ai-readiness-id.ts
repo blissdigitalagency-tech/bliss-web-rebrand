@@ -382,6 +382,9 @@ export const ID_PAGE: [string, string][] = [
   ["(tips===1?' tip':' tips')", "' saran'"],
   ["' thing'+(n>1?'s':'')+' to fix before AI can use it well.'", "' hal yang perlu diperbaiki agar AI bisa memakainya dengan baik.'"],
   ["'</span> refused to show our tool '+(c.what === 'page' ? 'this page' : 'its robots.txt file')+' (<span class=\"hr\">'", "'</span> menolak menampilkan '+(c.what === 'page' ? 'halaman ini' : 'file robots.txt-nya')+' ke alat kami (<span class=\"hr\">'"],
+  /* ---------- report numbers ---------- */
+  // "4 of 4" reads as English in the Indonesian report; a slash works in both
+  ["tile(ok+' of '+CH.length", "tile(ok+'/'+CH.length"],
 ];
 
 /** Text from the scan engine: whole sentences first, then patterns (applied in order) */

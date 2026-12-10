@@ -64,7 +64,7 @@ export default async function WebsitePage({ params }: PageProps<"/[lang]/service
         lang={lang}
         path="/services/website"
         name={t.meta.website.title}
-        serviceType="Website design and development"
+        serviceType={lang === "id" ? "Desain dan pembuatan website" : "Website design and development"}
         description={t.meta.website.description}
         crumbs={crumbs}
         faq={w.faq.items}

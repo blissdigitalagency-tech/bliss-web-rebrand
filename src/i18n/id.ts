@@ -178,7 +178,7 @@ export const id: Dictionary = {
   aboutHome: {
     titleA: "Agensi Google Partner",
     titleB: "*berbasis di Indonesia*",
-    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami jaga bagai milik kami sendiri.",
+    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami yang mengelolanya.",
   },
 
   about: {
@@ -448,7 +448,7 @@ export const id: Dictionary = {
 
   aboutPage: {
     eyebrow: "Tentang Kami",
-    title: "Milik Anda. |*Kami jaga bagai milik kami.*",
+    title: "Akun milik Anda. |*Kami yang kelola.*",
     lede: "Bliss Digital adalah agensi Google Partner di Jakarta. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
     storyEyebrow: "Cerita Kami",
     storyText:

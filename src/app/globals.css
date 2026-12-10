@@ -4811,6 +4811,11 @@ html[data-lang-switch] .hero .ring__fill { stroke-dashoffset: 2.3; }
   --fs-h4: 18px;
   --fs-body: 16px;
 }
+/* Narrow phones: page titles a touch smaller, so two-line headings such as
+   "Akun milik Anda. / Kami yang kelola." stay on two lines */
+@media (max-width: 400px) {
+  :root { --fs-h1: 40px; }
+}
 
 .page__title,
 .contact__title,

@@ -2,7 +2,7 @@
 // based on the visitor's browser language. Indonesian browsers get /id;
 // everyone else gets English.
 import { NextResponse, type NextRequest } from "next/server";
-import { defaultLocale, locales, type Locale } from "@/i18n/config";
+import { defaultLocale, LOCALE_HEADER, locales, type Locale } from "@/i18n/config";
 
 function preferred(request: NextRequest): Locale {
   const header = request.headers.get("accept-language") ?? "";
@@ -23,8 +23,15 @@ function preferred(request: NextRequest): Locale {
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const hasLocale = locales.some((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`));
-  if (hasLocale) return;
+  const locale = locales.find((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`));
+  if (locale) {
+    // Tell the 404 page (src/app/global-not-found.tsx) which language this
+    // address is in. It renders outside the [lang] layout, so it can't read
+    // the language from the route itself.
+    const headers = new Headers(request.headers);
+    headers.set(LOCALE_HEADER, locale);
+    return NextResponse.next({ request: { headers } });
+  }
   request.nextUrl.pathname = `/${preferred(request)}${pathname === "/" ? "" : pathname}`;
   return NextResponse.redirect(request.nextUrl);
 }
