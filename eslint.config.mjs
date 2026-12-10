@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
     // AI Readiness Check engine and tests: plain Node (CommonJS), tested by
     // its own suite (npm run test:ai-readiness)
     "ai-readiness/**",
+    // Tracking Checker engine and tests: the same (npm run test:tracking-checker)
+    "tracking-checker/**",
   ]),
 ]);
 

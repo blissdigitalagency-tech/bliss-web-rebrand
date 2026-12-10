@@ -59,6 +59,11 @@ export const en = {
       description:
         "Work out what your Google and Meta ads bring back in rupiah: your ROAS, your break-even ROAS and your profit. Free, no sign-up.",
     },
+    tracking: {
+      title: "Free Tracking Checker: GA4, Google Ads, Meta and TikTok Pixel",
+      description:
+        "Check which tracking tags your page loads: Google Tag Manager, GA4, Google Ads conversions, Meta Pixel and TikTok Pixel, plus your phone, WhatsApp and form links. Free, no sign-up.",
+    },
   },
 
   nav: {
@@ -79,6 +84,7 @@ export const en = {
     toolList: [
       { href: "/en/tools/ai-readiness", name: "AI Readiness Check", note: "Can AI read your website? Free check." },
       { href: "/en/tools/roas-calculator", name: "ROAS Calculator", note: "Are your ads paying for themselves? Free calculator." },
+      { href: "/en/tools/tracking-checker", name: "Tracking Checker", note: "Are your GA4, Google Ads and pixels set up? Free check." },
     ],
     contact: "Contact Us",
     cta: "Let’s Chat",
@@ -939,6 +945,218 @@ export const en = {
       ],
     },
     cta: { title: "We’ll check your tracking,", titleEm: "so you can trust these numbers.", button: "Let’s Chat" },
+  },
+
+  // Tracking Checker (/tools/tracking-checker). Report text uses {x} slots that
+  // src/components/tracking-checker.tsx fills in; the engine is tracking-checker/lib/scan.js.
+  tracking: {
+    eyebrow: "Tracking Checker",
+    // Followed by the month the site was last built
+    updated: "Updated",
+    title: "Can your website *count your customers?*",
+    lede: "Ads learn from the results your website reports back. Enter a page and this free checker shows which tracking tags load (Google Tag Manager, GA4, Google Ads, Meta Pixel and TikTok Pixel), whether Google Ads has a conversion set up, and how visitors can call, chat or send a form.",
+    actions: { primary: "Get Your Tracking Checked", secondary: "Our Services" },
+    form: {
+      label: "Page address",
+      placeholder: "yoursite.com/your-page",
+      button: "Check My Tracking",
+      busy: "Checking…",
+      note: "Free. No sign-up. Takes about 10 seconds.",
+      chips: "What we check",
+    },
+    errors: {
+      invalid: "Enter a valid website address.",
+      scheme: "This tool checks secure sites only. Enter an address that starts with https://.",
+      credentials: "Remove the user name and password from the address, then try again.",
+      port: "Enter the address without a port number, such as example.com.",
+      private: "Enter a public website address. This tool can’t check private or local networks.",
+      notFound: "We couldn’t find that website. Check the spelling of the address and try again.",
+      timeout: "The site didn’t answer in time. Try again in a moment.",
+      certificate: "The site’s security certificate isn’t valid, so we stopped. Browsers show a warning for this site too.",
+      refused: "The site’s server didn’t accept the connection. Check that the site is online.",
+      connect: "The site closed the connection before sending the page. Try again in a moment.",
+      blocked: "The site blocks automated checks like this one, so we couldn’t read it. Send us the address and we’ll check it by hand.",
+      redirects: "The address redirects too many times, so we stopped. Try the final address you land on in your browser.",
+      status: "The page answered with error {s}. Check the address and try again.",
+      notHtml: "That address isn’t a web page. Enter the address of a page on your site.",
+      throttled: "One check every 15 seconds, please. Try again shortly.",
+      failed: "The check failed. Please try again.",
+    },
+    report: {
+      checked: "Checked {d}",
+      read: "Read: the page, {c} Google tag file(s) and {s} site script(s)",
+      verdict: {
+        secret: { title: "A secret key is exposed. |*Fix this first.*", text: "Anyone who opens your page can copy it. Then work through the rest of the report." },
+        noTags: { title: "We found no tracking tags. |*Ads can’t learn from this page.*", text: "Without tags, Google, Meta and TikTok can’t see who visits or who gets in touch, so they can’t find more people like your customers." },
+        noConversion: { title: "Ads can see visitors, |*but not every enquiry.*", text: "Your tags load, but Google Ads has no conversion to learn from. Start with the items marked red." },
+        problems: { title: "Your tags load, |*with a few things to fix.*", text: "Start with the items marked red, then check the ones marked yellow." },
+        clean: { title: "Your tags are in place. |*Test one real enquiry to be sure.*", text: "Everything we can see looks right. The last step is to send one test enquiry and check that each platform records it." },
+      },
+      tiles: { found: "tags found", problems: "problems to fix", checks: "to check by hand" },
+      sections: { tags: "Tracking tags", contact: "Ways to get in touch" },
+      status: {
+        secret: "Key exposed",
+        found: "Found",
+        missing: "Not found",
+        unclear: "Unclear",
+        noConversion: "No conversion",
+        twice: "Loads twice",
+        several: "{n} IDs",
+        legacy: "Old code",
+        empty: "Empty message",
+        some: "Some empty",
+        check: "Check by hand",
+      },
+      where: { page: "in the page", gtm: "inside Tag Manager", both: "in the page and inside Tag Manager" },
+      fixLabel: "Fix:",
+      checkLabel: "Check:",
+      secrets: {
+        title: "Exposed keys",
+        intro: "We found a secret key in code that anyone can read. Treat it as already copied.",
+        detail: "{preview}, {where}.",
+        where: { page: "in the page’s code", gtm: "inside Tag Manager container {file}", script: "in the script file {file}" },
+        fix: "Remove it, publish the change, then revoke the key in that platform and create a new one. Keys like this belong on a server, never in a page or Tag Manager.",
+        note: "We show only the start and end of each key, so this report doesn’t spread it further.",
+        types: {
+          metaToken: "Meta access token (Conversions API)",
+          ga4Secret: "GA4 Measurement Protocol secret",
+          tiktokToken: "TikTok Events API token",
+          stripeKey: "Stripe secret key",
+          awsKey: "AWS access key",
+          privateKey: "Private key",
+          slackToken: "Slack token",
+          githubToken: "GitHub token",
+          sendgridKey: "SendGrid API key",
+          openaiKey: "OpenAI API key",
+          telegramToken: "Telegram bot token",
+          genericSecret: "Access token or secret key",
+        },
+      },
+      tags: {
+        gtm: {
+          name: "Google Tag Manager",
+          found: "Container {ids} loads on this page.",
+          read: "We read it to find the tags inside.",
+          unread: "We couldn’t read it, so tags set up inside it may be missing from this report.",
+          missing: "No Tag Manager container on this page. That’s fine if your tags are added another way.",
+        },
+        ga4: {
+          name: "Google Analytics 4",
+          found: "Measurement ID {ids}, {where}.",
+          missing: "No GA4 measurement ID found.",
+          missingFix: "Install GA4, ideally through Tag Manager, so you can see which visitors become enquiries.",
+          legacyFix: "Old Universal Analytics code is still on the page. Google stopped collecting data with it in July 2024, so it can be removed.",
+        },
+        ads: {
+          name: "Google Ads",
+          found: "Tag {ids}, {where}, with a conversion set up.",
+          noConversion: "Tag {ids} loads, {where}, but we found no conversion action in the page or in Tag Manager.",
+          noConversionFix: "Add a Google Ads conversion for your main enquiry, such as a booking, a form or a WhatsApp click, so Google can learn which searches bring customers. Without one, automated bidding can only aim for clicks.",
+          missing: "No Google Ads tag found. Only needed if you run Google Ads.",
+        },
+        meta: {
+          name: "Meta Pixel",
+          found: "Pixel {ids}, {where}.",
+          events: "Sends: {events}.",
+          unclear: "Meta’s code is on the page, but we couldn’t find a pixel ID. The pixel may be switched off, or get its ID later.",
+          missing: "Not found in the page, Tag Manager or the site’s scripts. Only needed if you advertise on Facebook or Instagram.",
+        },
+        tiktok: {
+          name: "TikTok Pixel",
+          found: "Pixel {ids}, {where}.",
+          events: "Sends: {events}.",
+          unclear: "TikTok’s code is on the page, but we couldn’t find a pixel ID. The pixel may be switched off, or get its ID later.",
+          missing: "Not found in the page, Tag Manager or the site’s scripts. Only needed if you advertise on TikTok.",
+        },
+        twiceFix: "{ids} loads twice, in the page and inside Tag Manager, which can count every visit twice. Keep one, usually the one in Tag Manager.",
+        severalFix: "{n} different IDs load on this page. That’s fine if they belong to different accounts on purpose. Otherwise, remove the ones you don’t use.",
+        unclearFix: "Open the page with Meta Pixel Helper or TikTok Pixel Helper (free browser extensions) to see whether the pixel fires.",
+      },
+      contact: {
+        none: "We found no phone link, WhatsApp link or form on this page. Visitors need an easy way to get in touch before any enquiry can be counted.",
+        phone: {
+          name: "Tap-to-call phone number",
+          found: "{n} link(s), to {numbers}.",
+          missing: "No tap-to-call link. On phones, a number people can tap gets more calls.",
+        },
+        whatsapp: {
+          name: "WhatsApp button",
+          yes: "{n} link(s) to {numbers}, with a message filled in.",
+          some: "{n} links to {numbers}. Some fill in a message and some open an empty chat.",
+          no: "{n} link(s) to {numbers}, with no message filled in.",
+          noFix: "Add a short pre-filled message, like “Hi, I’d like to ask about prices”. People start the chat faster, and you can tell which chats came from the website.",
+          unknown: "{n} short link(s). We can’t see the message behind them.",
+          script: "A WhatsApp chat button is added by a script.",
+          missing: "No WhatsApp link found.",
+        },
+        forms: {
+          name: "Enquiry form",
+          found: "{n} form(s) on this page.",
+          embedded: "{names} form embedded on this page.",
+          missing: "No enquiry form on this page.",
+        },
+        counted: {
+          name: "Is each enquiry counted?",
+          text: "We can see the buttons and forms, but not whether a click or a sent form reaches Google Ads, GA4, Meta or TikTok. That only shows when someone uses them.",
+          fix: "Send one test enquiry and confirm it appears in Google Ads, GA4 and your pixels’ event tools.",
+        },
+      },
+      limits: {
+        title: "What this check can’t see",
+        consent: "Tags that load only after a visitor accepts cookies. This page has a cookie banner, so some tags may be waiting for consent.",
+        consentGeneric: "Tags that load only after a visitor accepts cookies.",
+        platform: "Pixels added through {platform} apps, which load after the page opens.",
+        apps: "Tags an app or plugin adds after the page opens, as Shopify, Wix and similar builders do.",
+        server: "Server-side tracking, such as Meta’s Conversions API, TikTok’s Events API or server-side Tag Manager.",
+        fire: "Whether events actually fire. We read the code; we don’t click your buttons.",
+        lateLoad: "This page builds most of its content with JavaScript, and we found no tags in its code. They may be added after the page opens. Test with Google Tag Assistant, Meta Pixel Helper or TikTok Pixel Helper.",
+      },
+      cta: {
+        text: "Want certainty? We’ll test your tracking with one real enquiry and show you what each platform records.",
+        button: "Send This Report on WhatsApp",
+        whatsapp: "Hi Bliss, I checked {url} with your Tracking Checker: {f} of 5 tags found and {p} problem(s) to fix. Can you check my tracking?",
+        again: "Check another page",
+        newTab: "opens WhatsApp in a new tab",
+      },
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "Tracking questions",
+      items: [
+        {
+          q: "Is it safe to check my website?",
+          a: ["Yes. The checker downloads your page the way a browser does. It doesn’t log in, change anything or send forms, and we don’t keep a copy of the report."],
+        },
+        {
+          q: "Is it a problem that the report shows my tag and pixel IDs?",
+          a: [
+            "No. Tag and pixel IDs are written into every page so browsers can send data, and anyone can see them with “View page source”. They say where data goes, but they don’t give access to your accounts.",
+            "What must stay hidden are server keys, such as a Conversions API access token. If one is in your page or Tag Manager, the report warns you.",
+          ],
+        },
+        {
+          q: "It says a tag is missing, but I installed it. Why?",
+          a: [
+            "Some tags only load after a visitor accepts cookies, or are added by an app after the page opens. The checker reads the page’s code without running it, so it can miss those.",
+            "To test the live page, use Google Tag Assistant, Meta Pixel Helper or TikTok Pixel Helper. They are free browser extensions.",
+          ],
+        },
+        {
+          q: "What is a Google Ads conversion, and why does it matter?",
+          a: [
+            "A conversion is the action you want from a visitor, such as a booking, a sent form or a WhatsApp chat. When Google Ads records it, it learns which searches and ads bring customers.",
+            "Without a conversion, automated bidding can only aim for clicks, and you can’t see what your budget actually brings in.",
+          ],
+        },
+        {
+          q: "Do I need all five tags?",
+          a: [
+            "No. For Google Ads you need GA4 and a Google Ads tag with a conversion. The Meta and TikTok pixels only matter if you advertise there. Tag Manager is optional, but it keeps all your tags in one place.",
+          ],
+        },
+      ],
+    },
+    cta: { title: "Stop paying for clicks you can’t count.", titleEm: "We’ll set up the tracking that does.", button: "Let’s Chat" },
   },
 
   // Placeholder for sections that aren't ready (see src/lib/launch.ts)

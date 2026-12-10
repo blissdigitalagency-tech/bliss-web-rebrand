@@ -35,6 +35,9 @@ The site is available in English (/en) and Bahasa Indonesia (/id).
   check of whether Google AI Overviews, Gemini, ChatGPT and Meta AI can read a page
 - [ROAS Calculator](https://www.blissdigital.id/en/tools/roas-calculator): free
   calculator for the return on Google and Meta ad spend, with break-even ROAS and profit
+- [Tracking Checker](https://www.blissdigital.id/en/tools/tracking-checker): free
+  check of which tracking tags a page loads (Google Tag Manager, GA4, Google Ads
+  conversions, Meta Pixel, TikTok Pixel) and its phone, WhatsApp and form links
 
 ## Contact
 

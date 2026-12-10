@@ -44,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   };
 
   // Free tools (src/lib/ai-readiness-page.ts builds the AI Readiness Check)
-  const tools = ["/tools/ai-readiness", "/tools/roas-calculator"].flatMap((p) => entry(everywhere(p), "2026-11-11"));
+  const tools = ["/tools/ai-readiness", "/tools/roas-calculator", "/tools/tracking-checker"].flatMap((p) => entry(everywhere(p), "2026-11-11"));
 
   return [...pages, ...tools,...(COMING_SOON.cases ? [] : articles(getCaseStudies, "/case-studies")), ...(COMING_SOON.blog ? [] : articles(getPosts, "/blog"))];
 }

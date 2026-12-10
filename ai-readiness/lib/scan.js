@@ -1187,6 +1187,10 @@ const URL_PROBLEM_TEXT = {
   private: "Enter a public website address. This tool cannot check private or local networks.",
 };
 
+// The network layer, shared with the Tracking Checker (tracking-checker/lib/scan.js),
+// so both tools refuse private addresses and keep to the same limits
+exports.net = { normaliseUrl, urlProblem, allowPrivate, newScan, requestOnce, readCapped, decodeBody, fetchPage, refusal };
+
 exports._DATE_RE = DATE_RE; // for tests
 exports._urlProblem = (s) => { const u = normaliseUrl(s); return u ? urlProblem(u) : "invalid"; };
 exports._countWords = countWords;
