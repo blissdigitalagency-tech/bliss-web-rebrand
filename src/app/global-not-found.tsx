@@ -7,7 +7,7 @@ import { jakarta, fragment } from "./fonts";
 import { getDictionary, defaultLocale } from "@/i18n/config";
 import { NotFoundView } from "@/components/NotFoundView";
 
-export const metadata: Metadata = { title: "Page not found — Bliss Digital", robots: { index: false } };
+export const metadata: Metadata = { title: "Page not found | Bliss Digital", robots: { index: false } };
 
 export default function GlobalNotFound() {
   return (

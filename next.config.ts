@@ -19,11 +19,12 @@ const nextConfig: NextConfig = {
   },
   // The AI Readiness Check lives at /{lang}/tools/ai-readiness (built by
   // src/lib/ai-readiness-page.ts, which also sets its Content-Security-Policy).
-  // Its first address, /tools/ai-readiness, now leads there.
+  // Its first address, /tools/ai-readiness, now leads there. The redirects are
+  // permanent (308) so Google drops the old addresses and credits the new ones.
   async redirects() {
     return [
-      { source: "/tools/ai-readiness", destination: "/en/tools/ai-readiness", permanent: false },
-      { source: "/tools/roas-calculator", destination: "/en/tools/roas-calculator", permanent: false },
+      { source: "/tools/ai-readiness", destination: "/en/tools/ai-readiness", permanent: true },
+      { source: "/tools/roas-calculator", destination: "/en/tools/roas-calculator", permanent: true },
     ];
   },
   async headers() {

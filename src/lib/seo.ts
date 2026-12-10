@@ -27,7 +27,11 @@ export function pageMetadata({
   const url = (l: Locale) => `/${l}${byLocale[l] === "/" ? "" : byLocale[l]}`;
   const languages: Record<string, string> = {};
   for (const l of locales) if (byLocale[l] !== undefined) languages[l] = url(l);
-  if (byLocale.en !== undefined) languages["x-default"] = url("en");
+  // The homepage's x-default is "/", which src/proxy.ts sends to /en or /id by
+  // browser language: Google's setup for a language-redirecting homepage, so it
+  // stops treating "/" as a third copy of the homepage.
+  if (byLocale.en === "/") languages["x-default"] = "/";
+  else if (byLocale.en !== undefined) languages["x-default"] = url("en");
   const siteName = getDictionary(locale).meta.siteName;
 
   return {
@@ -40,7 +44,7 @@ export function pageMetadata({
       siteName,
       locale: ogLocale[locale],
       url: url(locale),
-      title: title ? `${title} — ${siteName}` : undefined,
+      title: title ? `${title} | ${siteName}` : undefined,
       description,
       images: [{ url: image || `/og-${locale}.png`, width: image ? undefined : 1200, height: image ? undefined : 630 }],
     },

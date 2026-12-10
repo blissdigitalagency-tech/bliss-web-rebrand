@@ -6,7 +6,9 @@ import { COMING_SOON } from "@/lib/launch";
 // Every page in both languages, with links between the translations
 export default function sitemap(): MetadataRoute.Sitemap {
   const entry = (paths: Partial<Record<Locale, string>>, lastModified?: string) => {
-    const languages = Object.fromEntries(Object.entries(paths).map(([l, p]) => [l, `${siteUrl}/${l}${p}`]));
+    const languages: Record<string, string> = Object.fromEntries(Object.entries(paths).map(([l, p]) => [l, `${siteUrl}/${l}${p}`]));
+    // Homepage: "/" redirects by browser language, so it is the x-default (as in src/lib/seo.ts)
+    if (paths.en === "") languages["x-default"] = `${siteUrl}/`;
     return Object.entries(paths).map(([l, p]) => ({
       url: `${siteUrl}/${l}${p}`,
       lastModified: lastModified ? new Date(lastModified) : undefined,
