@@ -1,12 +1,15 @@
 ---
-title: "Google Ads bringing clicks but no customers? Check these five things"
-topic: "Google Ads"
+title: Google Ads bringing clicks but no customers? Check these five things
+topic: Google Ads
 date: 2026-12-10
 readTime: 4
-image: "/images/blog/google-ads-clicks-but-no-customers/image.jpg"
-imageAlt: "Google search open on a laptop"
-excerpt: "Clicks cost money, and customers pay the bills. When the two don’t line up, the cause is usually one of five things, and most of them take an afternoon to fix."
-draft: true
+image: /images/blog/google-ads-clicks-but-no-customers/image.jpg
+imageAlt: Google search open on a laptop
+excerpt: >-
+  Clicks cost money, and customers pay the bills. When the two don’t line up,
+  the cause is usually one of five things, and most of them take an afternoon to
+  fix.
+draft: false
 ---
 ## A click is only the start
 
@@ -59,4 +62,4 @@ Two settings can waste budget for months before anyone notices:
 
 Fix these before you raise the budget. A smaller campaign that reaches the right people does more for your business than a bigger one that pays for curious clicks.
 
-> Not sure where your account is leaking? [Send us a message on WhatsApp](https://wa.me/628137903995). We’ll look at it with you and tell you in plain words what we would change first.
+> Not sure where your account is leaking? [Send us a message on WhatsApp](https://wa.me/628137903995). We’ll look at it with you and explain how we can make your ads succeed.
