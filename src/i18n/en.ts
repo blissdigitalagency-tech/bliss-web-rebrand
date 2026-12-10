@@ -575,7 +575,7 @@ export const en = {
 
   blogPage: {
     eyebrow: "Blog",
-    title: "Practical guides for |*Ads & Websites*",
+    title: "Practical Guides |*Ads & Websites*",
     lede: "Short guides from our team on ads, tracking and websites. What works, what to check, and what to ask your agency.",
     empty: "The first articles are on their way. Check back soon, or ask us anything on WhatsApp in the meantime.",
   },
