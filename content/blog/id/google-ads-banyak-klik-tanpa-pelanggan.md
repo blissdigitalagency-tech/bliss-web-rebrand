@@ -1,13 +1,16 @@
 ---
-title: "Google Ads banyak klik tapi tidak ada pelanggan? Cek lima hal ini"
-topic: "Google Ads"
+title: Google Ads banyak klik tapi tidak ada pelanggan? Cek lima hal ini
+topic: Google Ads
 date: 2026-12-10
-readTime: 4
-image: "/images/blog/google-ads-banyak-klik-tanpa-pelanggan/image.jpg"
-imageAlt: "Pencarian Google terbuka di laptop"
-excerpt: "Klik membutuhkan biaya, sedangkan pelangganlah yang membayar tagihan. Saat keduanya tidak sejalan, penyebabnya biasanya salah satu dari lima hal ini, dan sebagian besar bisa diperbaiki dalam satu sore."
-draft: true
-translationOf: "google-ads-clicks-but-no-customers"
+readTime: 5
+image: /images/blog/google-ads-banyak-klik-tanpa-pelanggan/image.jpg
+imageAlt: Pencarian Google terbuka di laptop
+excerpt: >-
+  Klik membutuhkan biaya, sedangkan pelangganlah yang membayar tagihan. Saat
+  keduanya tidak sejalan, penyebabnya biasanya salah satu dari lima hal ini, dan
+  sebagian besar bisa diperbaiki dalam satu sore.
+draft: false
+translationOf: google-ads-clicks-but-no-customers
 ---
 ## Klik hanyalah awal
 
@@ -17,9 +20,9 @@ Biasanya Google Ads tetap cocok. Ada yang bocor di antara pencarian dan penjuala
 
 ## 1. Iklan muncul untuk pencarian yang salah
 
-Google mencocokkan kata kunci Anda secara longgar. Klinik yang memasang kata kunci “dokter gigi” bisa membayar klik untuk “gaji dokter gigi”, “kuliah kedokteran gigi”, atau “cek gigi gratis”. Tidak satu pun dari mereka ingin membuat janji.
+Google mencocokkan kata kunci Anda secara longgar. Klinik yang memasang kata kunci “dokter gigi” bisa membayar klik untuk “gaji dokter gigi”, “kuliah kedokteran gigi”, atau “cek gigi gratis”. Tidak satu pun dari mereka sebenarnya ingin membuat janji.
 
-Buka laporan istilah penelusuran (search terms). Laporan ini menampilkan kata persis yang diketik orang sebelum mengklik. Tambahkan kata yang tidak akan pernah membeli sebagai kata kunci negatif, agar iklan Anda berhenti muncul untuk pencarian itu. Lakukan setiap minggu selama bulan pertama, lalu setiap beberapa minggu setelahnya.
+Buka laporan istilah penelusuran (search terms). Laporan ini menampilkan kata persis yang diketik orang sebelum mengklik. Tambahkan kata yang tidak akan pernah membeli sebagai kata kunci negatif, agar iklan Anda berhenti muncul untuk pencarian itu. Lakukan ini secara rutin.
 
 ## 2. Halaman tidak sesuai dengan iklan
 
@@ -33,10 +36,10 @@ Orang yang siap membeli ingin jalan yang paling singkat. Pastikan:
 
 - nomor telepon bisa diketuk untuk menelepon
 - tombol WhatsApp membuka chat dengan pesan singkat yang sudah terisi
-- formulir hanya menanyakan yang benar-benar perlu, sering kali cukup nama dan nomor
-- ada yang membalas dalam satu jam selama jam kerja
+- formulir hanya menanyakan yang benar-benar perlu, biasanya cukup nama dan nomor telepon
+- ada yang bisa membalas pesan selama jam kerja
 
-Pelanggan yang menunggu balasan sehari sering kali sudah booking di tempat lain.
+Pelanggan yang menunggu balasan sehari, biasanya sudah mencari alternatif booking di tempat lain.
 
 ## 4. Tracking menghitung hal yang salah
 
@@ -58,6 +61,6 @@ Dua pengaturan bisa menghabiskan anggaran berbulan-bulan sebelum ada yang menyad
 - Kirim satu pertanyaan ke bisnis Anda sendiri dan cek apakah tercatat
 - Cek pengaturan lokasi dan jadwal
 
-Perbaiki semua ini sebelum menaikkan anggaran. Kampanye yang lebih kecil tetapi menjangkau orang yang tepat memberi lebih banyak bagi bisnis Anda daripada kampanye besar yang membayar klik iseng.
+Perbaiki semua ini sebelum menaikkan anggaran. Kampanye kecil, tetapi menjangkau orang yang tepat, berkontribusi lebih banyak bagi bisnis Anda ketimbang kampanye besar yang cuma membayar klik iseng.
 
-> Tidak yakin di mana akun Anda bocor? [Kirim pesan lewat WhatsApp](https://wa.me/628137903995). Kami akan melihatnya bersama Anda dan menjelaskan dengan bahasa sederhana apa yang akan kami ubah lebih dulu.
+> Bingung mencari kebocoran di akun Anda? [Kirim pesan lewat WhatsApp](https://wa.me/628137903995). Kami akan mengeceknya bersama Anda dan menjelaskan bagaimana cara kami membantu agar iklan Anda sukses.
