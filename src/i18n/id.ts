@@ -77,7 +77,7 @@ export const id: Dictionary = {
       { href: "/id/tools/roas-calculator", name: "ROAS Calculator", note: "Apakah iklan Anda sudah balik modal? Kalkulator gratis." },
     ],
     contact: "Kontak",
-    cta: "Mari Ngobrol",
+    cta: "Hubungi Kami",
     openMenu: "Buka menu",
     closeMenu: "Tutup menu",
     main: "Utama",
@@ -105,7 +105,7 @@ export const id: Dictionary = {
   },
 
   common: {
-    letsChat: "Mari Ngobrol",
+    letsChat: "Hubungi Kami",
     startProject: "Mulai Proyek Anda",
     ourServices: "Layanan Kami",
     viewMore: "Lihat Semua",
@@ -557,7 +557,7 @@ export const id: Dictionary = {
 
   blogPage: {
     eyebrow: "Blog",
-    title: "Pemasaran, dengan *bahasa sederhana*",
+    title: "Panduan praktis untuk |*Iklan & Website Anda*",
     lede: "Panduan singkat dari tim kami tentang iklan, tracking, dan website. Apa yang berhasil, apa yang perlu dicek, dan apa yang perlu ditanyakan ke agensi Anda.",
     empty: "Artikel pertama sedang kami siapkan. Kunjungi lagi dalam waktu dekat, atau tanyakan apa saja lewat WhatsApp sementara itu.",
   },
@@ -769,7 +769,7 @@ export const id: Dictionary = {
       ],
     },
     more: "Lihat layanan website lengkap",
-    cta: { title: "Belum punya website, atau website Anda sepi?", titleEm: "Mari ngobrol." },
+    cta: { title: "Belum punya website, atau website Anda sepi?", titleEm: "Hubungi kami." },
   },
 
   socialPage: {
@@ -904,13 +904,13 @@ export const id: Dictionary = {
         },
       ],
     },
-    cta: { title: "Kami cek tracking Anda,", titleEm: "agar angka ini bisa dipercaya.", button: "Mari Ngobrol" },
+    cta: { title: "Kami cek tracking Anda,", titleEm: "agar angka ini bisa dipercaya.", button: "Hubungi Kami" },
   },
 
   comingSoon: {
     badge: "Segera Hadir",
     home: "Kembali ke Beranda",
-    contact: "Mari Ngobrol",
+    contact: "Hubungi Kami",
     cases: {
       title: "Studi kasus *segera hadir*",
       text: "Kami sedang menulis hasil nyata dari brand yang kami tangani. Sementara itu, kami siap menjelaskannya lewat panggilan.",
