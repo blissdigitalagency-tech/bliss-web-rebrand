@@ -2,7 +2,7 @@ import { Fragment } from "react";
 
 /**
  * Turns light markup in dictionary strings into elements:
- *   *words*            → <em>words</em> (the italic accent style)
+ *   *words*            → <em>words</em> (the accent colour; upright in headings)
  *   [[Fill in: ...]]   → a yellow placeholder the team still has to fill in
  *   [text](https://…)  → a link that opens in a new tab (used in FAQ answers)
  *   a | b              → a line break (used in the two-line stat labels)

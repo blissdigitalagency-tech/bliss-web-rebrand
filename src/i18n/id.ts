@@ -7,19 +7,19 @@ export const id: Dictionary = {
   meta: {
     siteName: "Bliss Digital",
     home: {
-      title: "Agensi Digital Marketing Jakarta, Google Partner | Bliss Digital",
+      title: "Agensi Digital Marketing Jakarta & Bali, Google Partner | Bliss Digital",
       description:
-        "Agensi Google Partner di Jakarta Selatan. Kami jalankan Google Ads, buat website, dan kelola media sosial, serta cek tracking sebelum iklan tayang.",
+        "Agensi Google Partner di Jakarta Selatan untuk bisnis di Jakarta dan Bali. Kami jalankan Google Ads, buat website, dan kelola media sosial, serta cek tracking sebelum iklan tayang.",
     },
     about: {
       title: "Tentang Kami",
       description:
-        "Bliss Digital adalah agensi pemasaran Google Partner di Jakarta Selatan. Kami menjalankan Google Ads dan website untuk bisnis yang ingin fokus pada pekerjaannya.",
+        "Bliss Digital adalah agensi pemasaran Google Partner di Jakarta Selatan. Kami menjalankan Google Ads dan website untuk bisnis di Jakarta dan Bali yang ingin fokus pada pekerjaannya.",
     },
     services: {
-      title: "Layanan Digital Marketing Jakarta",
+      title: "Layanan Digital Marketing Jakarta & Bali",
       description:
-        "Jasa Google Ads (kelola penuh, konsultasi, pelatihan), pembuatan website, dan manajemen media sosial di Jakarta. Satu tim, akun iklan tetap atas nama Anda.",
+        "Jasa Google Ads (kelola penuh, konsultasi, pelatihan), pembuatan website, dan manajemen media sosial di Jakarta dan Bali. Satu tim, akun iklan tetap atas nama Anda.",
     },
     cases: {
       title: "Studi Kasus",
@@ -38,19 +38,19 @@ export const id: Dictionary = {
       description: "Bagaimana Bliss Digital mengumpulkan, menggunakan, dan melindungi informasi yang Anda bagikan kepada kami.",
     },
     googleAds: {
-      title: "Jasa Google Ads Jakarta, Google Partner",
+      title: "Jasa Google Ads Jakarta & Bali, Google Partner",
       description:
-        "Agensi Google Partner di Jakarta. Kami jalankan Google Ads Anda, cek tracking sebelum iklan tayang, dan laporkan hasil dengan bahasa sederhana.",
+        "Agensi Google Partner untuk Jakarta dan Bali. Kami jalankan Google Ads Anda, cek tracking sebelum iklan tayang, dan laporkan hasil dengan bahasa sederhana.",
     },
     website: {
-      title: "Jasa Pembuatan Website Jakarta",
+      title: "Jasa Pembuatan Website Jakarta & Bali",
       description:
-        "Jasa pembuatan website di Jakarta. Kami rencanakan, tulis, desain, dan bangun website yang mudah ditemukan di Google dan bisa dibaca AI seperti ChatGPT.",
+        "Jasa pembuatan website di Jakarta dan Bali. Kami rencanakan, tulis, desain, dan bangun website yang mudah ditemukan di Google dan bisa dibaca AI seperti ChatGPT.",
     },
     social: {
-      title: "Jasa Social Media Management Jakarta",
+      title: "Jasa Social Media Management Jakarta & Bali",
       description:
-        "Jasa kelola Instagram dan TikTok di Jakarta: rencana konten bulanan, caption, desain, posting, balas komentar, dan laporan bulanan.",
+        "Jasa kelola Instagram dan TikTok di Jakarta dan Bali: rencana konten bulanan, caption, desain, posting, balas komentar, dan laporan bulanan.",
     },
     roas: {
       title: "Kalkulator ROAS Gratis untuk Iklan Google dan Meta",
@@ -136,7 +136,7 @@ export const id: Dictionary = {
   },
 
   hero: {
-    pill: "Agensi Digital Marketing di Jakarta",
+    pill: "Agensi Digital Marketing di Jakarta & Bali",
     title: "Bliss",
     titleEm: "Digital",
     lede: "Anda fokus menjalankan bisnis. Kami pastikan bisnis Anda menjangkau orang yang tepat, di waktu yang tepat, dengan pesan yang tepat.",
@@ -147,10 +147,10 @@ export const id: Dictionary = {
       adTitle: "Perawatan Gigi Nyaman di Jakarta Selatan · Booking Hari Ini",
       adDesc: "Janji temu di hari yang sama, buka 7 hari. Pemeriksaan, tambal gigi, dan pemutihan oleh dokter gigi yang ramah.",
       adLinks: "Booking online · Harga · Lokasi",
-      rank: "#1 di Google",
+      rank: "Contoh · #1 di Google",
       order: "Pesan sekarang",
       caption: "Kopi pagimu, siap sebelum kamu ☕",
-      statsLabel: "Booking · bulan ini",
+      statsLabel: "Contoh · Booking",
       speed: "Kecepatan website",
       found: "Muncul di Google & jawaban AI",
     },
@@ -177,26 +177,26 @@ export const id: Dictionary = {
   clients: {
     eyebrow: "Klien Kami",
     title: "Brand yang",
-    titleEm: "tumbuh bersama kami",
+    titleEm: "bekerja sama dengan kami",
     lede: "Setiap logo di sini adalah brand yang pernah kami kerjakan. Meski dari industri berbeda, cara kerjanya tetap sama: satu tujuan, tracking duluan, dan laporan yang mudah dipahami.",
   },
 
   aboutHome: {
     titleA: "Agensi Google Partner",
     titleB: "*berbasis di Indonesia*",
-    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami yang mengelolanya.",
+    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur di Jakarta dan Bali. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami yang mengelolanya.",
   },
 
   about: {
     eyebrow: "Tentang Kami",
     titleA: "Berangkat dari",
     titleB: "*Keyakinan* sederhana",
-    text: "Di Bliss, kami percaya digital marketing yang baik dimulai dari melakukan *hal yang tepat*, dengan *cara yang tepat.*",
+    text: "Bliss Digital berawal dari satu keyakinan: digital marketing yang baik dimulai dari melakukan *hal yang tepat*, dengan *cara yang tepat.*",
     imageAlt: "Seorang perempuan tersenyum sambil bekerja dengan laptop di rumah",
     stats: [
       { value: "3+", label: "Tahun|pengalaman" },
-      { value: "50M+", label: "Akun terjangkau|di semua platform" },
-      { value: "100+", label: "Proyek|sukses" },
+      { value: "50M+", label: "Audiens terjangkau|di semua platform" },
+      { value: "100+", label: "Proyek yang menaikkan|penjualan atau traffic" },
     ],
   },
 
@@ -223,7 +223,7 @@ export const id: Dictionary = {
             "Waktu yang tepat: jadwal, musim, dan pengaturan anggaran",
             "Pesan yang tepat: uji teks iklan dan materi kreatif",
             "Cek tracking sebelum anggaran dipakai",
-            "Tinjauan 360 rutin atas hasil Anda",
+            "Tinjauan 360 bulanan atas hasil Anda",
           ],
         },
         {
@@ -275,7 +275,7 @@ export const id: Dictionary = {
       title: "Manajemen Media Sosial",
       sub: "Instagram dan TikTok, direncanakan dan diunggah untuk Anda oleh Bliss.",
       plan: "Direncanakan dan Diunggah oleh Bliss",
-      desc: "Kami menjalankan Instagram dan TikTok Anda dari rencana hingga unggahan. Langganan bulanan.",
+      desc: "Kami merencanakan, menulis, mendesain, dan mengunggah konten Instagram dan TikTok Anda setiap bulan. Langganan bulanan.",
       button: "Tanya Soal Media Sosial",
       items: [
         "Rencana konten bulanan sesuai tujuan dan musim Anda",
@@ -297,7 +297,7 @@ export const id: Dictionary = {
     people: {
       label: "Orang yang Tepat",
       title: "Kami temukan orang yang paling mungkin membeli",
-      body: "Kami mempelajari pelanggan Anda: apa yang mereka cari, apa yang mereka suka, dan di mana mereka menghabiskan waktu. Lalu kami tampilkan iklan Anda kepada mereka, bukan kepada semua orang.",
+      body: "Kami mempelajari pelanggan Anda: apa yang mereka cari, apa yang mereka suka, dan di mana mereka menghabiskan waktu. Lalu kami tampilkan iklan Anda kepada orang-orang itu.",
       rows: ["Semua orang online", "Mencari yang Anda jual", "Siap membeli"],
       sig: "Orang yang *tepat.*",
     },
@@ -337,7 +337,7 @@ export const id: Dictionary = {
     reports: {
       label: "Laporan Jujur",
       title: "Kami beri tahu saat hasilnya belum berhasil",
-      body: "Tinjauan 360 rutin kami melihat iklan, tracking, website, konten, dan anggaran Anda secara bersamaan. Saat sesuatu tidak berjalan, kami beri tahu lebih awal dan tunjukkan apa yang akan kami ubah.",
+      body: "Tinjauan 360 bulanan kami melihat iklan, tracking, website, konten, dan anggaran Anda secara bersamaan. Saat sesuatu tidak berjalan, kami beri tahu lebih awal dan tunjukkan apa yang akan kami ubah.",
       now: "Kini",
       nowText: "Hasil di bawah target",
       next: "Lanjut",
@@ -359,7 +359,7 @@ export const id: Dictionary = {
     eyebrow: "Studi Kasus",
     title: "Studi",
     titleEm: "kasus",
-    lede: "Bermitra dengan tim yang memperlakukan pertumbuhan Anda dengan penuh perhatian. Kami memadukan strategi cerdas, eksekusi kreatif, dan komunikasi jujur untuk membantu bisnis Anda bergerak maju dengan jelas.",
+    lede: "Cara kami bekerja dengan bisnis seperti Anda: tujuan yang kami sepakati, rencananya, dan angka yang berubah.",
     pageTitle: "Hasil yang kami bantu *bangun*",
     pageLede: "Masalah nyata, rencana yang jelas, dan angka yang berubah. Lihat bagaimana kami bekerja dengan bisnis seperti Anda.",
   },
@@ -373,13 +373,13 @@ export const id: Dictionary = {
       {
         q: "Apa saja yang termasuk dalam “dikelola penuh”?",
         a: [
-          "Untuk Google Ads, kami merencanakan, membangun, dan menjalankan kampanye Anda setiap hari. Kami menemukan orang yang tepat, memilih waktu yang tepat, serta menulis dan menguji pesan yang tepat. Sebelum anggaran dipakai, kami cek tracking Anda. Kami meninjau hasil secara rutin dan melakukan perubahan lebih awal saat sesuatu tidak berjalan.",
+          "Untuk Google Ads, kami merencanakan, membangun, dan menjalankan kampanye Anda setiap hari. Kami menemukan orang yang tepat, memilih waktu yang tepat, serta menulis dan menguji pesan yang tepat. Sebelum anggaran dipakai, kami cek tracking Anda. Kami meninjau hasil setiap bulan dan melakukan perubahan lebih awal saat sesuatu tidak berjalan.",
         ],
       },
       {
         q: "Berapa banyak waktu saya yang dibutuhkan?",
         a: [
-          "Sangat sedikit. Setelah panggilan pertama dan penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan rutin dan untuk menyetujui promo atau pesan iklan baru.",
+          "Sangat sedikit. Setelah panggilan pertama dan penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan bulanan dan untuk menyetujui promo atau pesan iklan baru.",
         ],
       },
       {
@@ -398,7 +398,7 @@ export const id: Dictionary = {
       {
         q: "Bagaimana kalian melaporkan hasil?",
         a: [
-          "Kami sepakati satu tujuan bersama Anda terlebih dahulu, seperti penjualan, prospek, atau booking. Lalu kami lakukan tinjauan 360 lengkap atas hasil Anda secara rutin. Tinjauan ini mencakup iklan, tracking, website, konten, dan anggaran Anda. Kami presentasikan dan jelaskan dengan bahasa sederhana.",
+          "Kami sepakati satu tujuan bersama Anda terlebih dahulu, seperti penjualan, prospek, atau booking. Lalu kami lakukan tinjauan 360 lengkap atas hasil Anda setiap bulan. Tinjauan ini mencakup iklan, tracking, website, konten, dan anggaran Anda. Kami presentasikan dan jelaskan dengan bahasa sederhana.",
         ],
       },
       {
@@ -455,10 +455,10 @@ export const id: Dictionary = {
   aboutPage: {
     eyebrow: "Tentang Kami",
     title: "Akun milik Anda. |*Kami yang kelola.*",
-    lede: "Bliss Digital adalah agensi Google Partner di Jakarta. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
+    lede: "Bliss Digital adalah agensi Google Partner di Jakarta yang bekerja dengan bisnis di Jakarta dan Bali. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
     storyEyebrow: "Cerita Kami",
     storyText:
-      "Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
+      "Bliss Digital berawal dari satu keyakinan: melakukan hal yang tepat, dengan cara yang tepat. Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di Jakarta, Bali, dan seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
     mvEyebrow: "Visi dan Misi",
     mvTitle: "Mengapa kami *melakukan ini*",
     mission: "Misi Kami",
@@ -473,7 +473,7 @@ export const id: Dictionary = {
     beliefs: [
       ["Satu tujuan jelas dulu", "Penjualan, prospek, atau booking. Kami sepakati sebelum anggaran dipakai, agar setiap keputusan punya alasan."],
       ["Tracking sebelum iklan", "Kami pastikan setiap hasil tercatat dengan benar, dan mengujinya dengan satu aksi nyata."],
-      ["Laporan yang mudah dipahami", "Tinjauan 360 rutin atas iklan, tracking, website, konten, dan anggaran Anda, dijelaskan tanpa istilah rumit."],
+      ["Laporan yang mudah dipahami", "Tinjauan 360 bulanan atas iklan, tracking, website, konten, dan anggaran Anda, dijelaskan tanpa istilah rumit."],
       ["Akun atas nama Anda", "Google Ads dan Analytics tetap atas nama bisnis Anda. Anda membayar biaya iklan langsung ke platform."],
     ],
     clientsLede: "Setiap logo di sini adalah brand yang pernah kami kerjakan. Meski dari industri berbeda, cara kerjanya tetap sama: satu tujuan, tracking duluan, dan laporan yang mudah dipahami.",
@@ -490,30 +490,30 @@ export const id: Dictionary = {
 
   servicesPage: {
     eyebrow: "Layanan Kami",
-    title: "Layanan digital marketing *di Jakarta*",
+    title: "Layanan digital marketing *di Jakarta dan Bali*",
     lede: "Google Ads, pembuatan website, dan manajemen media sosial untuk bisnis di Jakarta, Bali, dan seluruh Indonesia. Pilih satu layanan atau gabungkan beberapa, dan tim yang sama mengerjakan semuanya.",
     jump: { google: "Google Ads", web: "Pembuatan Website", social: "Media Sosial" },
     google: {
       title: "Google Ads",
-      lede: "Muncul saat orang mencari apa yang Anda jual. Bliss Digital membangun kampanye Google Ads berdasarkan kata-kata yang benar-benar diketik pelanggan Anda, lalu mengubah pencarian itu menjadi telepon, chat WhatsApp, dan booking. Sebelum ada biaya iklan yang keluar, tim kami memastikan setiap hasil tercatat dengan benar di Google Ads dan GA4. Setelah kampanye berjalan, tim kami menyesuaikan bid, kata kunci, dan iklan setiap hari. Dalam review 360 rutin, Anda mendapat penjelasan dengan bahasa sederhana tentang apa yang berhasil, apa yang belum, dan langkah berikutnya. Akun Google Ads tetap atas nama bisnis Anda, dan biaya iklan Anda bayar langsung ke Google.",
+      lede: "Muncul saat orang mencari apa yang Anda jual. Bliss Digital membangun kampanye Google Ads berdasarkan kata-kata yang benar-benar diketik pelanggan Anda, lalu mengubah pencarian itu menjadi telepon, chat WhatsApp, dan booking. Sebelum ada biaya iklan yang keluar, tim kami memastikan setiap hasil tercatat dengan benar di Google Ads dan GA4. Setelah kampanye berjalan, tim kami menyesuaikan bid, kata kunci, dan iklan setiap hari. Dalam review 360 bulanan, Anda mendapat penjelasan dengan bahasa sederhana tentang apa yang berhasil, apa yang belum, dan langkah berikutnya. Akun Google Ads tetap atas nama bisnis Anda, dan biaya iklan Anda bayar langsung ke Google.",
       button: "Tanya Soal Google Ads",
       imageAlt: "Pencarian Google terbuka di laptop",
-      waysTitle: "Tiga Cara Bekerja Sama dengan Kami",
+      waysTitle: "Tiga cara bekerja sama dengan kami",
       ways: [
-        ["Dikelola Penuh", "Kami merencanakan, membangun, dan menjalankan kampanye Anda setiap hari. Langganan bulanan.", "Tanya Soal Kelola Penuh", "google-ads", "Yang Termasuk dalam Kelola Penuh"],
-        ["Konsultasi", "Anda menjalankan Google Ads sendiri dan ingin tinjauan dari ahli. Anda mendapat rencana aksi tertulis.", "Tanya Soal Konsultasi", "consultation", "Yang Termasuk dalam Konsultasi"],
-        ["Pelatihan", "Untuk tim perusahaan dan perorangan yang ingin menjalankan Google Ads sendiri.", "Tanya Soal Pelatihan", "training", "Yang Termasuk dalam Pelatihan"],
+        ["Dikelola Penuh", "Kami merencanakan, membangun, dan menjalankan kampanye Anda setiap hari. Langganan bulanan.", "Tanya Soal Kelola Penuh", "google-ads", "Yang termasuk dalam kelola penuh"],
+        ["Konsultasi", "Anda menjalankan Google Ads sendiri dan ingin tinjauan dari ahli. Anda mendapat rencana aksi tertulis.", "Tanya Soal Konsultasi", "consultation", "Yang termasuk dalam konsultasi"],
+        ["Pelatihan", "Untuk tim perusahaan dan perorangan yang ingin menjalankan Google Ads sendiri.", "Tanya Soal Pelatihan", "training", "Yang termasuk dalam pelatihan"],
       ],
-      includedTitle: "Yang Termasuk dalam Kelola Penuh",
+      includedTitle: "Yang termasuk dalam kelola penuh",
       included: [
         "Orang yang tepat: riset audiens dan kata kunci",
         "Waktu yang tepat: jadwal, musim, dan pengaturan anggaran",
         "Pesan yang tepat: uji teks iklan dan materi kreatif",
         "Tracking konversi dan GA4 dicek sebelum anggaran dipakai",
         "Pengecekan dan penyesuaian harian untuk bid, kata kunci, dan iklan",
-        "Tinjauan 360 rutin atas hasil Anda",
+        "Tinjauan 360 bulanan atas hasil Anda",
       ],
-      tagsTitle: "Jenis Kampanye yang Kami Jalankan",
+      tagsTitle: "Jenis kampanye yang kami jalankan",
       tags: ["Search", "Performance Max", "Display", "Demand Gen", "YouTube", "Lokal dan Maps"],
     },
     web: {
@@ -521,7 +521,7 @@ export const id: Dictionary = {
       lede: "Website cepat yang bisa ditemukan orang, Google, dan alat pencarian AI, dengan jalur jelas dari minat ke WhatsApp, booking, atau formulir. Bliss Digital merencanakan, menulis, mendesain, dan membangun setiap halaman. Setiap halaman dibuat agar mudah ditemukan di Google (SEO) dan memberi jawaban jelas yang bisa dibaca ChatGPT, Gemini, dan Google AI Overviews (GEO). GA4 dan pelacakan konversi dipasang saat peluncuran, dan setiap halaman diuji di ponsel dan komputer sebelum tayang.",
       button: "Tanya Soal Website Baru",
       imageAlt: "Desain aplikasi terbuka di Figma pada monitor",
-      includedTitle: "Yang Termasuk dalam Pembuatan Website",
+      includedTitle: "Yang termasuk",
       included: [
         "Merencanakan, menulis, mendesain, dan membangun setiap halaman",
         "Muncul di Google (SEO): halaman cepat, struktur jelas, dan kata pencarian yang tepat",
@@ -530,14 +530,14 @@ export const id: Dictionary = {
         "GA4 dan tracking konversi terpasang saat peluncuran",
         "Setiap halaman diuji di ponsel dan komputer sebelum peluncuran",
       ],
-      tagsTitle: "Pekerjaan Desain",
+      tagsTitle: "Pekerjaan desain",
       tags: ["Desain web", "UI mobile", "Wireframe", "Prototipe", "Design system"],
     },
     social: {
       title: "Manajemen Media Sosial",
-      lede: "Bliss Digital menjalankan Instagram dan TikTok Anda dari rencana hingga unggahan. Setiap bulan dimulai dengan rencana konten yang disusun sesuai tujuan dan musim bisnis Anda. Tim kami menulis caption dengan gaya bahasa brand Anda, mendesain post, carousel, dan video pendek, menjadwalkan semuanya, serta membalas komentar dan pesan. Laporan bulanan menunjukkan jangkauan dan engagement Anda, serta apa yang sebaiknya diunggah berikutnya.",
+      lede: "Bliss Digital merencanakan, menulis, mendesain, dan mengunggah konten Instagram dan TikTok Anda. Setiap bulan dimulai dengan rencana konten yang disusun sesuai tujuan dan musim bisnis Anda. Tim kami menulis caption dengan gaya bahasa brand Anda, mendesain post, carousel, dan video pendek, menjadwalkan semuanya, serta membalas komentar dan pesan. Laporan bulanan menunjukkan jangkauan dan engagement Anda, serta apa yang sebaiknya diunggah berikutnya.",
       button: "Tanya Soal Media Sosial",
-      includedTitle: "Yang Termasuk dalam Manajemen Media Sosial",
+      includedTitle: "Yang termasuk",
       included: [
         "Rencana konten bulanan sesuai tujuan dan musim Anda",
         "Copywriting dan caption dengan gaya bahasa brand Anda",
@@ -550,8 +550,8 @@ export const id: Dictionary = {
       tags: ["Instagram", "TikTok"],
     },
     stepsEyebrow: "Cara Kami Memulai",
-    stepsTitle: "Dari obrolan pertama ke *hasil pertama*",
-    stepsLede: "Setelah penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan rutin dan untuk menyetujui promo atau pesan iklan baru.",
+    stepsTitle: "Lima langkah untuk *memulai*",
+    stepsLede: "Setelah penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan bulanan dan untuk menyetujui promo atau pesan iklan baru.",
     steps: [
       ["Panggilan pertama", "Kami mengenal bisnis, pelanggan, dan tujuan Anda.", "Telepon atau WhatsApp"],
       ["Proposal", "Anda menerima rencana, jadwal, dan biaya secara tertulis sebelum memutuskan.", "Tertulis"],
@@ -576,13 +576,13 @@ export const id: Dictionary = {
     updatedValue: "11 November 2026",
     sections: [
       {
-        h: "Siapa Kami",
+        h: "Siapa kami",
         p: [
           "Website ini dikelola oleh PT Blissindo Kreasi Digital (“Bliss Digital”, “kami”), Epiwalk Office Suite Lt. 5 Unit A501, Kawasan Rasuna Epicentrum, Jl. HR Rasuna Said, Jakarta Selatan, DKI Jakarta 12940, Indonesia. Kami memproses data pribadi sesuai Undang-Undang Pelindungan Data Pribadi (UU No. 27 Tahun 2022).",
         ],
       },
       {
-        h: "Data yang Kami Kumpulkan",
+        h: "Data yang kami kumpulkan",
         p: [
           "Saat Anda mengirim formulir kontak, kami mengumpulkan:",
           ["nama dan alamat email Anda", "nomor WhatsApp dan website perusahaan Anda, jika Anda mengisinya", "layanan yang Anda minati dan pesan Anda"],
@@ -590,25 +590,25 @@ export const id: Dictionary = {
         ],
       },
       {
-        h: "Cara Kami Menggunakannya",
+        h: "Cara kami menggunakannya",
         p: [
           "Kami menggunakan informasi Anda hanya untuk membalas pertanyaan Anda, menyiapkan proposal, dan, jika Anda menjadi klien, menjalankan pekerjaan yang disepakati. Kami tidak menjual data Anda, dan kami tidak memasukkan Anda ke milis tanpa bertanya.",
         ],
       },
       {
-        h: "Siapa Lagi yang Melihatnya",
+        h: "Siapa lagi yang melihatnya",
         p: [
           "Kiriman formulir disimpan di Google, yang menyediakan formulir dan spreadsheet yang kami gunakan. Jika kita bekerja sama, anggota tim kami yang menangani akun Anda dapat melihat detail Anda. Saat Anda mengunjungi situs ini, Google dan Meta juga menerima informasi tentang kunjungan Anda, seperti dijelaskan di bagian “Cookie dan Analitik”. Selain itu, kami membagikan data kepada pihak lain hanya jika diwajibkan hukum.",
         ],
       },
       {
-        h: "Berapa Lama Kami Menyimpannya",
+        h: "Berapa lama kami menyimpannya",
         p: [
           "Kami menyimpan pertanyaan selama 180 hari, dan data klien selama diwajibkan hukum untuk keperluan bisnis dan pajak.",
         ],
       },
       {
-        h: "Cookie dan Analitik",
+        h: "Cookie dan analitik",
         p: [
           "Situs ini memakai alat berikut, yang memasang cookie di browser Anda saat Anda berkunjung:",
           [
@@ -625,7 +625,7 @@ export const id: Dictionary = {
         ],
       },
       {
-        h: "Perubahan Kebijakan Ini",
+        h: "Perubahan kebijakan ini",
         p: ["Jika kami mengubah kebijakan ini, kami akan memperbarui tanggal di bagian atas halaman ini."],
       },
     ],
@@ -635,7 +635,7 @@ export const id: Dictionary = {
     crumbs: { home: "Beranda", services: "Layanan", current: "Google Ads" },
     eyebrow: "Google Ads",
     title: "Jasa Google Ads *oleh Google Partner*",
-    lede: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami merencanakan, membangun, dan menjalankan kampanye Google Ads untuk bisnis di Jakarta, Bali, dan seluruh Indonesia, dari hotel dan klinik hingga brand makanan, ritel, dan manufaktur. Anda bisa menyerahkan seluruh akun ke kami, meminta tinjauan sekali jalan, atau melatih tim Anda sendiri.",
+    lede: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami merencanakan, membangun, dan menjalankan kampanye Google Ads untuk hotel, klinik, brand makanan, ritel, dan manufaktur di Jakarta, Bali, dan seluruh Indonesia. Anda bisa menyerahkan seluruh akun ke kami, meminta tinjauan sekali jalan, atau melatih tim Anda sendiri.",
     howTitle: "Cara kami menjalankan kampanye Anda",
     tracking: {
       eyebrow: "Tracking Dulu",
@@ -649,9 +649,9 @@ export const id: Dictionary = {
       ],
     },
     review: {
-      eyebrow: "Tinjauan 360 Rutin",
+      eyebrow: "Tinjauan 360 Bulanan",
       title: "Hasil dijelaskan dengan *bahasa sederhana*",
-      lede: "Secara rutin, kami membahas akun Anda bersama Anda: iklannya, dan semua hal yang menentukan apakah satu klik menjadi pelanggan.",
+      lede: "Setiap bulan, kami membahas akun Anda bersama Anda: iklannya, dan semua hal yang menentukan apakah satu klik menjadi pelanggan.",
       items: [
         "Iklan: pencarian, kata kunci, dan pesan mana yang menghasilkan",
         "Tracking: apakah setiap hasil masih tercatat dengan benar",
@@ -697,12 +697,12 @@ export const id: Dictionary = {
         {
           q: "Bagaimana hasilnya dilaporkan?",
           a: [
-            "Kami sepakati satu tujuan dulu, misalnya penjualan, leads, atau booking. Lalu kami jalankan tinjauan 360 rutin atas iklan, tracking, website, konten, dan anggaran Anda, dan menjelaskan hasilnya dengan bahasa sederhana.",
+            "Kami sepakati satu tujuan dulu, misalnya penjualan, leads, atau booking. Lalu kami jalankan tinjauan 360 bulanan atas iklan, tracking, website, konten, dan anggaran Anda, dan menjelaskan hasilnya dengan bahasa sederhana.",
           ],
         },
         {
           q: "Berapa banyak waktu saya yang dibutuhkan?",
-          a: ["Sangat sedikit. Setelah panggilan pertama dan penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan rutin dan untuk menyetujui promo atau pesan iklan baru."],
+          a: ["Sangat sedikit. Setelah panggilan pertama dan penyiapan, kami menangani pekerjaan harian. Kami butuh Anda untuk tinjauan bulanan dan untuk menyetujui promo atau pesan iklan baru."],
         },
       ],
     },
@@ -717,7 +717,7 @@ export const id: Dictionary = {
     howTitle: "Yang termasuk dalam website baru",
     steps: {
       eyebrow: "Alur Proyek",
-      title: "Dari rencana hingga tayang, *setiap halaman diuji*",
+      title: "Lima langkah sampai tayang, *setiap halaman diuji*",
       lede: "Kami mengerjakan setiap langkahnya, dan setiap halaman diuji di ponsel dan komputer sebelum website tayang.",
       items: [
         ["Rencana", "Kami sepakati untuk siapa website ini dan apa yang harus dilakukan pengunjung: menelepon, chat WhatsApp, booking, atau mengisi formulir.", "Sebelum desain"],
@@ -781,7 +781,7 @@ export const id: Dictionary = {
   socialPage: {
     crumbs: { current: "Media Sosial" },
     title: "Instagram dan TikTok *yang tetap aktif*",
-    lede: "Bliss Digital mengelola Instagram dan TikTok untuk bisnis di Jakarta, Bali, dan seluruh Indonesia, dari hotel dan klinik hingga brand makanan dan ritel. Satu tim mengerjakan semuanya setiap bulan, dan laporan di akhir bulan menunjukkan apa yang berhasil.",
+    lede: "Bliss Digital mengelola Instagram dan TikTok untuk hotel, klinik, brand makanan, dan ritel di Jakarta, Bali, dan seluruh Indonesia. Satu tim mengerjakan semuanya setiap bulan, dan laporan di akhir bulan menunjukkan apa yang berhasil.",
     howTitle: "Yang termasuk dalam manajemen media sosial",
     steps: {
       eyebrow: "Setiap Bulan",

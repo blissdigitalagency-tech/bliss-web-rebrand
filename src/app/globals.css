@@ -380,7 +380,7 @@ body {
 .hero__word { display: inline-block; }
 
 em.hero__word {
-  font-style: italic;
+  font-style: normal;
   color: var(--accent);
 }
 
@@ -813,7 +813,7 @@ em.hero__word {
 }
 
 .tagline__line em {
-  font-style: italic;
+  font-style: normal;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1569,7 +1569,7 @@ em.hero__word {
 }
 
 .why__title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--accent);
 }
 
@@ -4643,7 +4643,7 @@ button.way:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px
 }
 
 .intro__name em {
-  font-style: italic;
+  font-style: normal;
   color: var(--headline-end);
 }
 
@@ -5437,4 +5437,10 @@ html[data-lang-switch] .hero .ring__fill { stroke-dashoffset: 2.3; }
   .roas__grid { grid-template-columns: 1fr; }
   .roas__results { position: static; }
   .roas-explain__list { grid-template-columns: 1fr; }
+}
+
+/* Accent words in headings (*words* in the copy) keep their colour but are
+   not italic. Accent words in body text stay italic. */
+:is(h1, h2, h3, h4, h5, h6) em {
+  font-style: normal;
 }

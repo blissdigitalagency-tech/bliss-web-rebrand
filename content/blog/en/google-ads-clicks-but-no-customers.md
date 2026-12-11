@@ -62,4 +62,4 @@ Two settings can waste budget for months before anyone notices:
 
 Fix these before you raise the budget. A smaller campaign that reaches the right people does more for your business than a bigger one that pays for curious clicks.
 
-> Not sure where your account is leaking? [Send us a message on WhatsApp](https://wa.me/628137903995). We’ll look at it with you and explain how we can make your ads succeed.
+> Not sure where your account is leaking? [Send us a message on WhatsApp](https://wa.me/628137903995). We’ll look at it with you and tell you which of the five leaks to fix first.

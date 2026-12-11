@@ -57,7 +57,7 @@ export const ID_PAGE: [string, string][] = [
   ["<h3>One question becomes many</h3>", "<h3>Satu pertanyaan menjadi banyak</h3>"],
   ["<p>&ldquo;Best dinner in Seminyak&rdquo; becomes several smaller searches that you never see.</p>", "<p>&ldquo;Makan malam terbaik di Seminyak&rdquo; menjadi beberapa pencarian kecil yang tidak pernah Anda lihat.</p>"],
   ["<h3>It collects short pieces of text</h3>", "<h3>AI mengumpulkan potongan teks pendek</h3>"],
-  ["<p>Paragraphs of roughly 70 to 150 words, not whole pages.</p>", "<p>Paragraf sekitar 70 sampai 150 kata, bukan halaman utuh.</p>"],
+  ["<p>It takes paragraphs of roughly 70 to 150 words from each page.</p>", "<p>AI mengambil paragraf sekitar 70 sampai 150 kata dari setiap halaman.</p>"],
   ["<h3>It picks a few and names them</h3>", "<h3>AI memilih beberapa dan menyebut sumbernya</h3>"],
   ["<p>One paragraph of yours competes against paragraphs from other sites.</p>", "<p>Satu paragraf Anda bersaing dengan paragraf dari situs lain.</p>"],
 

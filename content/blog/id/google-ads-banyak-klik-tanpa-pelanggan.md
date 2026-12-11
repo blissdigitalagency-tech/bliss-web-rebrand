@@ -63,4 +63,4 @@ Dua pengaturan bisa menghabiskan anggaran berbulan-bulan sebelum ada yang menyad
 
 Perbaiki semua ini sebelum menaikkan anggaran. Kampanye kecil, tetapi menjangkau orang yang tepat, berkontribusi lebih banyak bagi bisnis Anda ketimbang kampanye besar yang cuma membayar klik iseng.
 
-> Bingung mencari kebocoran di akun Anda? [Kirim pesan lewat WhatsApp](https://wa.me/628137903995). Kami akan mengeceknya bersama Anda dan menjelaskan bagaimana cara kami membantu agar iklan Anda sukses.
+> Bingung mencari kebocoran di akun Anda? [Kirim pesan lewat WhatsApp](https://wa.me/628137903995). Kami akan mengeceknya bersama Anda dan memberi tahu kebocoran mana yang perlu diperbaiki lebih dulu.

@@ -1,6 +1,6 @@
 // English copy for every page. id.ts must have the same shape (TypeScript
-// checks it). Wrap words in *asterisks* to set them in the italic accent
-// style; see rich() in src/components/Rich.tsx.
+// checks it). Wrap words in *asterisks* to set them in the accent
+// colour (italic in body text, upright in headings); see rich() in src/components/Rich.tsx.
 //
 // Blog posts, case studies and the client logos are not here: they live in
 // /content and are edited in Keystatic (/keystatic).
@@ -9,19 +9,19 @@ export const en = {
   meta: {
     siteName: "Bliss Digital",
     home: {
-      title: "Digital Marketing Agency Jakarta, Google Partner | Bliss Digital",
+      title: "Digital Marketing Agency Jakarta & Bali, Google Partner | Bliss Digital",
       description:
-        "Google Partner agency in South Jakarta. We run Google Ads, build websites and manage social media for you, and check your tracking before any ad spend.",
+        "Google Partner agency in South Jakarta, working with businesses in Jakarta and Bali. We run Google Ads, websites and social media, and check your tracking before any ad spend.",
     },
     about: {
       title: "About Us",
       description:
-        "Bliss Digital is a Google Partner marketing agency in South Jakarta. We run Google Ads and websites for businesses that would rather focus on their work.",
+        "Bliss Digital is a Google Partner marketing agency in South Jakarta. We run Google Ads and websites for businesses in Jakarta and Bali that would rather focus on their work.",
     },
     services: {
-      title: "Digital Marketing Services in Jakarta",
+      title: "Digital Marketing Services in Jakarta & Bali",
       description:
-        "Google Ads management, consultation and training, website creation and social media management in Jakarta. One team, and your ad accounts stay in your name.",
+        "Google Ads management, consultation and training, website creation and social media management in Jakarta and Bali. One team, and your ad accounts stay in your name.",
     },
     cases: {
       title: "Case Studies",
@@ -40,19 +40,19 @@ export const en = {
       description: "How Bliss Digital collects, uses and protects the information you share with us.",
     },
     googleAds: {
-      title: "Google Ads Agency in Jakarta, Google Partner",
+      title: "Google Ads Agency in Jakarta & Bali, Google Partner",
       description:
-        "Google Partner agency in Jakarta. We plan and run your Google Ads, check tracking before any spend, and report in plain words. Your account stays yours.",
+        "Google Partner agency for Jakarta and Bali. We plan and run your Google Ads, check tracking before any spend, and report in plain words. Your account stays yours.",
     },
     website: {
-      title: "Website Design and Development in Jakarta",
+      title: "Website Design and Development in Jakarta & Bali",
       description:
-        "We plan, write, design and build websites in Jakarta that Google and AI tools like ChatGPT can read, with tracking set up at launch.",
+        "We plan, write, design and build websites in Jakarta and Bali that Google and AI tools like ChatGPT can read, with tracking set up at launch.",
     },
     social: {
-      title: "Social Media Management in Jakarta",
+      title: "Social Media Management in Jakarta & Bali",
       description:
-        "Instagram and TikTok management in Jakarta: a monthly content plan, captions, design, posting, replies and a monthly report from Bliss Digital.",
+        "Instagram and TikTok management in Jakarta and Bali: a monthly content plan, captions, design, posting, replies and a monthly report from Bliss Digital.",
     },
     roas: {
       title: "Free ROAS Calculator for Google and Meta Ads",
@@ -145,7 +145,7 @@ export const en = {
 
   hero: {
     // Part of the page's main heading (h1), so it says what we are and where
-    pill: "Digital Marketing Agency in Jakarta",
+    pill: "Digital Marketing Agency in Jakarta & Bali",
     title: "Bliss",
     titleEm: "Digital",
     lede: "You focus on running your business. We make sure it reaches the right people, at the right time, with the right message.",
@@ -157,10 +157,10 @@ export const en = {
       adTitle: "Gentle Dental Care in South Jakarta · Book Today",
       adDesc: "Same-day appointments, open 7 days. Check-ups, fillings and whitening by friendly dentists.",
       adLinks: "Book online · Prices · Location",
-      rank: "#1 on Google",
+      rank: "Example · #1 on Google",
       order: "Order now",
       caption: "Your morning cup, ready before you are ☕",
-      statsLabel: "Bookings · this month",
+      statsLabel: "Example · Bookings",
       speed: "Website speed",
       found: "Found on Google & AI answers",
     },
@@ -188,8 +188,8 @@ export const en = {
 
   clients: {
     eyebrow: "Our Clients",
-    title: "Brands that",
-    titleEm: "grew with us",
+    title: "Brands",
+    titleEm: "we work with",
     lede: "Every logo here is a business we’ve looked after. Different industries, the same way of working: one goal, tracking first, and reports you can follow.",
   },
 
@@ -197,19 +197,19 @@ export const en = {
   aboutHome: {
     titleA: "A Google Partner agency",
     titleB: "*based in Indonesia*",
-    text: "Bliss Digital is a Google Partner agency in South Jakarta. We run Google Ads, websites and social media for hotels, clinics, food brands, retailers and manufacturers. We *check the tracking before we spend*, and we explain every result in plain words. Your ad accounts stay in your name, and we look after them as if they were our own.",
+    text: "Bliss Digital is a Google Partner agency in South Jakarta. We run Google Ads, websites and social media for hotels, clinics, food brands, retailers and manufacturers in Jakarta and Bali. We *check the tracking before we spend*, and we explain every result in plain words. Your ad accounts stay in your name, and we look after them as if they were our own.",
   },
 
   about: {
     eyebrow: "About Us",
     titleA: "Built on",
     titleB: "a simple *belief*",
-    text: "At Bliss, we believe good digital marketing starts with doing the *right things*, the *right way.*",
+    text: "Bliss Digital started with one belief: good digital marketing starts with doing the *right things*, the *right way.*",
     imageAlt: "A smiling woman working on her laptop at home",
     stats: [
       { value: "3+", label: "Years of|experience" },
-      { value: "50M+", label: "Accounts reached|across all platforms" },
-      { value: "100+", label: "Successful|projects" },
+      { value: "50M+", label: "Audience reached|across all platforms" },
+      { value: "100+", label: "Projects that grew|sales or traffic" },
     ],
   },
 
@@ -236,7 +236,7 @@ export const en = {
             "Right time: schedules, seasons, and budget pacing",
             "Right message: ad copy and creative testing",
             "Tracking check before any spend",
-            "A regular 360 review of your results",
+            "A monthly 360 review of your results",
           ],
         },
         {
@@ -288,7 +288,7 @@ export const en = {
       title: "Social Media Management",
       sub: "Instagram and TikTok, planned and posted for you by Bliss.",
       plan: "Planned and Posted by Bliss",
-      desc: "We run your Instagram and TikTok from plan to post. Monthly subscription.",
+      desc: "We plan, write, design and post your Instagram and TikTok content every month. Monthly subscription.",
       button: "Ask About Social Media",
       items: [
         "A monthly content plan built around your goals and seasons",
@@ -310,7 +310,7 @@ export const en = {
     people: {
       label: "Right People",
       title: "We find the people most likely to buy",
-      body: "We study your customers: what they search for, what they like, and where they spend time. Then we show your ads to them, not to everyone.",
+      body: "We study your customers: what they search for, what they like, and where they spend time. Then we show your ads to those people.",
       rows: ["Everyone online", "Looking for what you sell", "Ready to buy"],
       sig: "The right *people.*",
     },
@@ -350,7 +350,7 @@ export const en = {
     reports: {
       label: "Honest Reports",
       title: "We tell you when it isn’t working",
-      body: "Our regular 360 review looks at your ads, tracking, website, content, and budget together. When something doesn’t work, we tell you early and show you what we will change.",
+      body: "Our monthly 360 review looks at your ads, tracking, website, content, and budget together. When something doesn’t work, we tell you early and show you what we will change.",
       now: "Now",
       nowText: "Result is below target",
       next: "Next",
@@ -372,7 +372,7 @@ export const en = {
     eyebrow: "Case Studies",
     title: "Case",
     titleEm: "studies",
-    lede: "Partner with a team that treats your growth with the care it deserves. We combine smart strategy, creative execution, and honest communication to help your business move forward with clarity.",
+    lede: "How we work with businesses like yours: the goal we agreed on, the plan, and the numbers that changed.",
     pageTitle: "Results we helped *build*",
     pageLede: "Real problems, clear plans, and the numbers that changed. See how we work with businesses like yours.",
   },
@@ -386,13 +386,13 @@ export const en = {
       {
         q: "What does “fully managed” include?",
         a: [
-          "For Google Ads, we plan, build, and run your campaigns every day. We find the right people, choose the right time, and write and test the right message. Before any spend, we check your tracking. We review your results regularly and make changes early when something doesn’t work.",
+          "For Google Ads, we plan, build, and run your campaigns every day. We find the right people, choose the right time, and write and test the right message. Before any spend, we check your tracking. We review your results every month and make changes early when something doesn’t work.",
         ],
       },
       {
         q: "How much of my time will this take?",
         a: [
-          "Very little. After the first call and the setup, we handle the daily work. We need you for the regular review and to approve new offers or ad messages.",
+          "Very little. After the first call and the setup, we handle the daily work. We need you for the monthly review and to approve new offers or ad messages.",
         ],
       },
       {
@@ -411,7 +411,7 @@ export const en = {
       {
         q: "How do you report results?",
         a: [
-          "We agree on one goal with you first, such as sales, leads, or bookings. We then run a full 360 review of your results on a regular basis. It covers your ads, tracking, website, content, and budget. We present it to you and explain it in plain words.",
+          "We agree on one goal with you first, such as sales, leads, or bookings. We then run a full 360 review of your results every month. It covers your ads, tracking, website, content, and budget. We present it to you and explain it in plain words.",
         ],
       },
       {
@@ -470,10 +470,10 @@ export const en = {
     eyebrow: "About Us",
     // "|" starts a new line: one sentence per line
     title: "You own it. |*We run it like it’s ours.*",
-    lede: "Bliss Digital is a Google Partner agency in Jakarta. We take the same responsibility for your accounts as we would for our own. Your accounts stay in your name, and you can log in at any time. We do the work, and you always know what we’re doing and the reason behind it.",
+    lede: "Bliss Digital is a Google Partner agency in Jakarta, working with businesses in Jakarta and Bali. We take the same responsibility for your accounts as we would for our own. Your accounts stay in your name, and you can log in at any time. We do the work, and you always know what we’re doing and the reason behind it.",
     storyEyebrow: "Our Story",
     storyText:
-      "Most business owners don’t have time to learn ad platforms, read dashboards and rewrite their website. Bliss Digital does that work for them, every day, and explains the results in plain words. The agency is a Google Partner based in South Jakarta and works with businesses across Indonesia: hotels, clinics, food brands, retailers and manufacturers. Each client works with the same small team the whole time.",
+      "Bliss Digital started with one belief: do the right things, the right way. Most business owners don’t have time to learn ad platforms, read dashboards and rewrite their website. Bliss Digital does that work for them, every day, and explains the results in plain words. The agency is a Google Partner based in South Jakarta and works with businesses in Jakarta, Bali and across Indonesia: hotels, clinics, food brands, retailers and manufacturers. Each client works with the same small team the whole time.",
     mvEyebrow: "Vision and Mission",
     mvTitle: "Why we *do this*",
     mission: "Our Mission",
@@ -488,7 +488,7 @@ export const en = {
     beliefs: [
       ["One clear goal first", "Sales, leads or bookings. We agree on it before any spend, so every decision has a reason."],
       ["Tracking before ads", "We check that every result is counted correctly, and test it with one real action."],
-      ["Reports you can follow", "A regular 360 review of your ads, tracking, website, content and budget, explained without jargon."],
+      ["Reports you can follow", "A monthly 360 review of your ads, tracking, website, content and budget, explained without jargon."],
       ["Your accounts, your name", "Google Ads and Analytics stay in your business’s name. You pay ad spend to the platform directly."],
     ],
     clientsLede: "Every logo here is a business we’ve looked after. Different industries, the same way of working: one goal, tracking first, and reports you can follow.",
@@ -505,41 +505,41 @@ export const en = {
 
   servicesPage: {
     eyebrow: "Our Services",
-    title: "Digital marketing services *in Jakarta*",
+    title: "Digital marketing services *in Jakarta and Bali*",
     lede: "Google Ads, website creation and social media management for businesses in Jakarta, Bali and across Indonesia. Pick one service or combine them, and the same team handles all of it.",
     jump: { google: "Google Ads", web: "Website Creation", social: "Social Media" },
     google: {
       title: "Google Ads",
-      lede: "Show up when people search for what you sell. Bliss Digital builds Google Ads campaigns around the words your customers actually type, then turns those searches into calls, WhatsApp chats and bookings. Before any money is spent, the team checks that every result is tracked correctly in Google Ads and GA4. After launch, the team adjusts bids, keywords and ads every day. In a regular 360 review, you hear in plain words what worked, what didn’t and what comes next. Your Google Ads account stays in your business’s name, and you pay ad spend to Google directly.",
+      lede: "Show up when people search for what you sell. Bliss Digital builds Google Ads campaigns around the words your customers actually type, then turns those searches into calls, WhatsApp chats and bookings. Before any money is spent, the team checks that every result is tracked correctly in Google Ads and GA4. After launch, the team adjusts bids, keywords and ads every day. In a monthly 360 review, you hear in plain words what worked, what didn’t and what comes next. Your Google Ads account stays in your business’s name, and you pay ad spend to Google directly.",
       button: "Ask About Google Ads",
       imageAlt: "Google search open on a laptop",
-      waysTitle: "Three Ways to Work with Us",
+      waysTitle: "Three ways to work with us",
       // Each way: name, description, contact link, contact form key, and the
       // heading over its checklist. The checklists for Consultation and
       // Training come from services.google.tabs.
       ways: [
-        ["Fully Managed", "We plan, build and run your campaigns every day. Monthly subscription.", "Ask About Full Management", "google-ads", "What Full Management Includes"],
-        ["Consultation", "You run Google Ads yourself and want an expert review. You get a written action plan.", "Ask About Consultation", "consultation", "What a Consultation Includes"],
-        ["Training", "For company teams and individuals who want to run Google Ads themselves.", "Ask About Training", "training", "What Training Includes"],
+        ["Fully Managed", "We plan, build and run your campaigns every day. Monthly subscription.", "Ask About Full Management", "google-ads", "What full management includes"],
+        ["Consultation", "You run Google Ads yourself and want an expert review. You get a written action plan.", "Ask About Consultation", "consultation", "What a consultation includes"],
+        ["Training", "For company teams and individuals who want to run Google Ads themselves.", "Ask About Training", "training", "What training includes"],
       ],
-      includedTitle: "What Full Management Includes",
+      includedTitle: "What full management includes",
       included: [
         "Right people: audience and keyword research",
         "Right time: schedules, seasons and budget pacing",
         "Right message: ad copy and creative testing",
         "Conversion tracking and GA4 checked before any spend",
         "Daily checks and changes to bids, keywords and ads",
-        "A regular 360 review of your results",
+        "A monthly 360 review of your results",
       ],
-      tagsTitle: "Campaign Types We Run",
+      tagsTitle: "Campaign types we run",
       tags: ["Search", "Performance Max", "Display", "Demand Gen", "YouTube", "Local and Maps"],
     },
     web: {
       title: "Website Creation",
-      lede: "A fast website that people, Google and AI search tools can find, with a clear path from interest to WhatsApp, booking or a form. Bliss Digital plans, writes, designs and builds every page. Each page is built to be found on Google (SEO) and to give clear answers that ChatGPT, Gemini and Google AI Overviews can read (GEO). GA4 and conversion tracking are set up at launch, and every page is tested on phones and computers before it goes live.",
+      lede: "A fast website that people, Google and AI search tools can find, with a clear next step: WhatsApp, a booking or a form. Bliss Digital plans, writes, designs and builds every page. Each page is built to be found on Google (SEO) and to give clear answers that ChatGPT, Gemini and Google AI Overviews can read (GEO). GA4 and conversion tracking are set up at launch, and every page is tested on phones and computers before it goes live.",
       button: "Ask About a New Website",
       imageAlt: "An app design open in Figma on a desktop monitor",
-      includedTitle: "What a New Website Includes",
+      includedTitle: "What’s included",
       included: [
         "Plan, write, design and build every page",
         "Found on Google (SEO): fast pages, clear structure and the right search words",
@@ -548,14 +548,14 @@ export const en = {
         "GA4 and conversion tracking set up at launch",
         "Every page tested on phones and computers before launch",
       ],
-      tagsTitle: "Design Work",
+      tagsTitle: "Design work",
       tags: ["Web design", "Mobile UI", "Wireframes", "Prototypes", "Design systems"],
     },
     social: {
       title: "Social Media Management",
-      lede: "Bliss Digital runs your Instagram and TikTok from plan to post. Each month starts with a content plan built around your goals and seasons. The team writes captions in your brand’s voice, designs posts, carousels and short videos, schedules everything and replies to comments and messages. A monthly report shows your reach and engagement, and what to post next.",
+      lede: "Bliss Digital plans, writes, designs and posts your Instagram and TikTok content. Each month starts with a content plan built around your goals and seasons. The team writes captions in your brand’s voice, designs posts, carousels and short videos, schedules everything and replies to comments and messages. A monthly report shows your reach and engagement, and what to post next.",
       button: "Ask About Social Media",
-      includedTitle: "What Social Media Management Includes",
+      includedTitle: "What’s included",
       included: [
         "A monthly content plan built around your goals and seasons",
         "Copywriting and captions in your brand’s voice",
@@ -568,8 +568,8 @@ export const en = {
       tags: ["Instagram", "TikTok"],
     },
     stepsEyebrow: "How We Start",
-    stepsTitle: "From first chat to *first results*",
-    stepsLede: "After the setup, we handle the daily work. We need you for the regular review and to approve new offers or ad messages.",
+    stepsTitle: "Five steps to *get started*",
+    stepsLede: "After the setup, we handle the daily work. We need you for the monthly review and to approve new offers or ad messages.",
     steps: [
       ["First call", "We learn about your business, your customers and your goals.", "Call or WhatsApp"],
       ["Proposal", "You get the plan, the timeline and the fee, in writing, before you commit.", "In writing"],
@@ -595,13 +595,13 @@ export const en = {
     // Each section: heading, then paragraphs; a paragraph that is an array is a bullet list
     sections: [
       {
-        h: "Who We Are",
+        h: "Who we are",
         p: [
           "This website is run by PT Blissindo Kreasi Digital (“Bliss Digital”, “we”), Epiwalk Office Suite Lt. 5 Unit A501, Kawasan Rasuna Epicentrum, Jl. HR Rasuna Said, Jakarta Selatan, DKI Jakarta 12940, Indonesia. We handle personal data in line with Indonesia’s Personal Data Protection Law (Law No. 27 of 2022).",
         ],
       },
       {
-        h: "What We Collect",
+        h: "What we collect",
         p: [
           "When you send us the contact form, we collect:",
           ["your name and email address", "your WhatsApp number and company website, if you give them", "the service you’re interested in and your message"],
@@ -609,25 +609,25 @@ export const en = {
         ],
       },
       {
-        h: "How We Use It",
+        h: "How we use it",
         p: [
           "We use your information only to reply to your enquiry, prepare a proposal, and, if you become a client, run the work we agreed. We don’t sell your data, and we don’t add you to a mailing list without asking.",
         ],
       },
       {
-        h: "Who Else Sees It",
+        h: "Who else sees it",
         p: [
-          "Form submissions are stored with Google, which provides the form and spreadsheet we use. If we work together, people on our team who run your account can see your details. When you visit this site, Google and Meta also receive information about your visit, as described under “Cookies and Analytics”. Otherwise, we share data with others only when the law requires it.",
+          "Form submissions are stored with Google, which provides the form and spreadsheet we use. If we work together, people on our team who run your account can see your details. When you visit this site, Google and Meta also receive information about your visit, as described under “Cookies and analytics”. Otherwise, we share data with others only when the law requires it.",
         ],
       },
       {
-        h: "How Long We Keep It",
+        h: "How long we keep it",
         p: [
           "We keep enquiries for 180 days, and client records for as long as the law requires for business and tax purposes.",
         ],
       },
       {
-        h: "Cookies and Analytics",
+        h: "Cookies and analytics",
         p: [
           "This site uses the following tools, which set cookies in your browser when you visit:",
           [
@@ -638,13 +638,13 @@ export const en = {
         ],
       },
       {
-        h: "Your Rights",
+        h: "Your rights",
         p: [
           "You can ask us to show you the data we hold about you, correct it, or delete it. You can also withdraw your consent at any time. Email admin@blissdigital.id and we will reply within the time the law requires.",
         ],
       },
       {
-        h: "Changes to This Policy",
+        h: "Changes to this policy",
         p: ["If we change this policy, we will update the date at the top of this page."],
       },
     ] as { h: string; p: (string | string[])[] }[],
@@ -656,7 +656,7 @@ export const en = {
     crumbs: { home: "Home", services: "Services", current: "Google Ads" },
     eyebrow: "Google Ads",
     title: "Google Ads *by a Google Partner*",
-    lede: "Bliss Digital is a Google Partner agency in South Jakarta. We plan, build and run Google Ads campaigns for businesses in Jakarta, Bali and across Indonesia, from hotels and clinics to food brands, retailers and manufacturers. You can hand us the whole account, ask for a one-off review, or have your own team trained.",
+    lede: "Bliss Digital is a Google Partner agency in South Jakarta. We plan, build and run Google Ads campaigns for hotels, clinics, food brands, retailers and manufacturers in Jakarta, Bali and across Indonesia. You can hand us the whole account, ask for a one-off review, or have your own team trained.",
     howTitle: "How we run your campaigns",
     tracking: {
       eyebrow: "Tracking First",
@@ -670,9 +670,9 @@ export const en = {
       ],
     },
     review: {
-      eyebrow: "Regular 360 Review",
+      eyebrow: "Monthly 360 Review",
       title: "Results, explained in *plain words*",
-      lede: "On a regular schedule, we go through your account with you: the ads, and everything that decides whether a click becomes a customer.",
+      lede: "Every month, we go through your account with you: the ads, and everything that decides whether a click becomes a customer.",
       items: [
         "Ads: which searches, keywords and messages brought results",
         "Tracking: whether every result is still counted correctly",
@@ -718,12 +718,12 @@ export const en = {
         {
           q: "How do you report results?",
           a: [
-            "We agree on one goal with you first, such as sales, leads or bookings. Then we run a regular 360 review of your ads, tracking, website, content and budget, and explain the results in plain words.",
+            "We agree on one goal with you first, such as sales, leads or bookings. Then we run a monthly 360 review of your ads, tracking, website, content and budget, and explain the results in plain words.",
           ],
         },
         {
           q: "How much of my time will this take?",
-          a: ["Very little. After the first call and the setup, we handle the daily work. We need you for the regular review and to approve new offers or ad messages."],
+          a: ["Very little. After the first call and the setup, we handle the daily work. We need you for the monthly review and to approve new offers or ad messages."],
         },
       ],
     },
@@ -741,7 +741,7 @@ export const en = {
     howTitle: "What a new website includes",
     steps: {
       eyebrow: "How a Project Runs",
-      title: "From plan to launch, *every page tested*",
+      title: "Five steps to launch, *every page tested*",
       lede: "We handle every step, and every page is tested on phones and computers before the website goes live.",
       items: [
         ["Plan", "We agree on who the website is for and what visitors should do: call, chat on WhatsApp, book or fill in a form.", "Before any design"],
@@ -807,7 +807,7 @@ export const en = {
   socialPage: {
     crumbs: { current: "Social Media" },
     title: "Instagram and TikTok *that stay active*",
-    lede: "Bliss Digital runs Instagram and TikTok for businesses in Jakarta, Bali and across Indonesia, from hotels and clinics to food brands and retailers. One team handles the whole month, and a report at the end shows what worked.",
+    lede: "Bliss Digital runs Instagram and TikTok for hotels, clinics, food brands and retailers in Jakarta, Bali and across Indonesia. One team handles the whole month, and a report at the end shows what worked.",
     howTitle: "What social media management includes",
     steps: {
       eyebrow: "Every Month",
