@@ -7,19 +7,19 @@ export const id: Dictionary = {
   meta: {
     siteName: "Bliss Digital",
     home: {
-      title: "Agensi Digital Marketing Jakarta & Bali, Google Partner | Bliss Digital",
+      title: "Agensi Digital Marketing Jakarta, Google Partner | Bliss Digital",
       description:
-        "Agensi Google Partner di Jakarta Selatan untuk bisnis di Jakarta dan Bali. Kami jalankan Google Ads, buat website, dan kelola media sosial, serta cek tracking sebelum iklan tayang.",
+        "Agensi Google Partner di Jakarta Selatan. Kami jalankan Google Ads, buat website, dan kelola media sosial, serta cek tracking sebelum iklan tayang.",
     },
     about: {
       title: "Tentang Kami",
       description:
-        "Bliss Digital adalah agensi pemasaran Google Partner di Jakarta Selatan. Kami menjalankan Google Ads dan website untuk bisnis di Jakarta dan Bali yang ingin fokus pada pekerjaannya.",
+        "Bliss Digital adalah agensi pemasaran Google Partner di Jakarta Selatan. Kami menjalankan Google Ads dan website untuk bisnis yang ingin fokus pada pekerjaannya.",
     },
     services: {
-      title: "Layanan Digital Marketing Jakarta & Bali",
+      title: "Layanan Digital Marketing Jakarta",
       description:
-        "Jasa Google Ads (kelola penuh, konsultasi, pelatihan), pembuatan website, dan manajemen media sosial di Jakarta dan Bali. Satu tim, akun iklan tetap atas nama Anda.",
+        "Jasa Google Ads (kelola penuh, konsultasi, pelatihan), pembuatan website, dan manajemen media sosial di Jakarta. Satu tim, akun iklan tetap atas nama Anda.",
     },
     cases: {
       title: "Studi Kasus",
@@ -38,19 +38,19 @@ export const id: Dictionary = {
       description: "Bagaimana Bliss Digital mengumpulkan, menggunakan, dan melindungi informasi yang Anda bagikan kepada kami.",
     },
     googleAds: {
-      title: "Jasa Google Ads Jakarta & Bali, Google Partner",
+      title: "Jasa Google Ads Jakarta, Google Partner",
       description:
-        "Agensi Google Partner untuk Jakarta dan Bali. Kami jalankan Google Ads Anda, cek tracking sebelum iklan tayang, dan laporkan hasil dengan bahasa sederhana.",
+        "Agensi Google Partner di Jakarta. Kami jalankan Google Ads Anda, cek tracking sebelum iklan tayang, dan laporkan hasil dengan bahasa sederhana.",
     },
     website: {
-      title: "Jasa Pembuatan Website Jakarta & Bali",
+      title: "Jasa Pembuatan Website Jakarta",
       description:
-        "Jasa pembuatan website di Jakarta dan Bali. Kami rencanakan, tulis, desain, dan bangun website yang mudah ditemukan di Google dan bisa dibaca AI seperti ChatGPT.",
+        "Jasa pembuatan website di Jakarta. Kami rencanakan, tulis, desain, dan bangun website yang mudah ditemukan di Google dan bisa dibaca AI seperti ChatGPT.",
     },
     social: {
-      title: "Jasa Social Media Management Jakarta & Bali",
+      title: "Jasa Social Media Management Jakarta",
       description:
-        "Jasa kelola Instagram dan TikTok di Jakarta dan Bali: rencana konten bulanan, caption, desain, posting, balas komentar, dan laporan bulanan.",
+        "Jasa kelola Instagram dan TikTok di Jakarta: rencana konten bulanan, caption, desain, posting, balas komentar, dan laporan bulanan.",
     },
     roas: {
       title: "Kalkulator ROAS Gratis untuk Iklan Google dan Meta",
@@ -136,7 +136,7 @@ export const id: Dictionary = {
   },
 
   hero: {
-    pill: "Agensi Digital Marketing di Jakarta & Bali",
+    pill: "Agensi Digital Marketing di Jakarta",
     title: "Bliss",
     titleEm: "Digital",
     lede: "Anda fokus menjalankan bisnis. Kami pastikan bisnis Anda menjangkau orang yang tepat, di waktu yang tepat, dengan pesan yang tepat.",
@@ -184,7 +184,7 @@ export const id: Dictionary = {
   aboutHome: {
     titleA: "Agensi Google Partner",
     titleB: "*berbasis di Indonesia*",
-    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur di Jakarta dan Bali. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami yang mengelolanya.",
+    text: "Bliss Digital adalah agensi Google Partner di Jakarta Selatan. Kami menjalankan Google Ads, website, dan media sosial untuk hotel, klinik, brand makanan, ritel, dan manufaktur. Kami *mengecek tracking sebelum mengeluarkan anggaran*, dan kami jelaskan setiap hasil dengan bahasa sederhana. Akun iklan tetap atas nama Anda, dan kami yang mengelolanya.",
   },
 
   about: {
@@ -455,10 +455,10 @@ export const id: Dictionary = {
   aboutPage: {
     eyebrow: "Tentang Kami",
     title: "Akun milik Anda. |*Kami yang kelola.*",
-    lede: "Bliss Digital adalah agensi Google Partner di Jakarta yang bekerja dengan bisnis di Jakarta dan Bali. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
+    lede: "Bliss Digital adalah agensi Google Partner di Jakarta. Kami bertanggung jawab atas akun Anda seperti akun kami sendiri. Akun tetap atas nama Anda, dan Anda bisa login kapan saja. Kami yang mengerjakan, dan Anda selalu tahu apa yang kami lakukan dan alasannya.",
     storyEyebrow: "Cerita Kami",
     storyText:
-      "Bliss Digital berawal dari satu keyakinan: melakukan hal yang tepat, dengan cara yang tepat. Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di Jakarta, Bali, dan seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
+      "Bliss Digital berawal dari satu keyakinan: melakukan hal yang tepat, dengan cara yang tepat. Kebanyakan pemilik bisnis tidak punya waktu untuk mempelajari platform iklan, membaca dashboard, dan menulis ulang website. Bliss Digital mengerjakannya untuk mereka, setiap hari, dan menjelaskan hasilnya dengan bahasa sederhana. Agensi ini adalah Google Partner yang berbasis di Jakarta Selatan dan bekerja dengan bisnis di seluruh Indonesia: hotel, klinik, brand makanan, ritel, dan manufaktur. Setiap klien bekerja dengan tim kecil yang sama sepanjang kerja sama.",
     mvEyebrow: "Visi dan Misi",
     mvTitle: "Mengapa kami *melakukan ini*",
     mission: "Misi Kami",
@@ -490,7 +490,7 @@ export const id: Dictionary = {
 
   servicesPage: {
     eyebrow: "Layanan Kami",
-    title: "Layanan digital marketing *di Jakarta dan Bali*",
+    title: "Layanan digital marketing *di Jakarta*",
     lede: "Google Ads, pembuatan website, dan manajemen media sosial untuk bisnis di Jakarta, Bali, dan seluruh Indonesia. Pilih satu layanan atau gabungkan beberapa, dan tim yang sama mengerjakan semuanya.",
     jump: { google: "Google Ads", web: "Pembuatan Website", social: "Media Sosial" },
     google: {
